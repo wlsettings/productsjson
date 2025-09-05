@@ -1,0 +1,44 @@
+{
+  "id": "health-wellness",
+  "name": "Health & Wellness",
+  "description": "Health products and wellness equipment photography",
+  "icon": "Heart",
+  "category": "Health & Wellness",
+  "baseInstructions": "Create inspiring health and wellness product photography with vitality appeal:",
+  "fields": [
+    {
+      "id": "wellness_product",
+      "type": "image_upload",
+      "label": "Wellness Product",
+      "required": true
+    },
+    {
+      "id": "wellness_environment",
+      "type": "dropdown",
+      "label": "Wellness Environment",
+      "required": true,
+      "options": ["Spa Setting", "Home Wellness", "Fitness Studio", "Medical Office", "Natural Outdoor"]
+    },
+    {
+      "id": "health_context",
+      "type": "dropdown",
+      "label": "Health Context",
+      "required": true,
+      "options": ["Product Benefits", "Active Use", "Wellness Routine", "Health Journey", "Professional Care"]
+    },
+    {
+      "id": "wellness_presentations",
+      "type": "checkbox_group",
+      "label": "Wellness Presentations",
+      "required": false,
+      "options": ["Product Focus", "Wellness Routine", "Health Benefits", "Lifestyle Integration", "Professional Use"]
+    },
+    {
+      "id": "health_benefits",
+      "type": "textarea",
+      "label": "Health Benefits",
+      "required": false,
+      "placeholder": "Describe the wellness benefits or health improvements this product provides..."
+    }
+  ]
+}

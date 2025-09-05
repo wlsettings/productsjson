@@ -1,0 +1,44 @@
+{
+  "id": "makeup",
+  "name": "Makeup Products",
+  "description": "Beauty product photography and cosmetic displays",
+  "icon": "Palette",
+  "category": "Beauty & Cosmetics",
+  "baseInstructions": "Create beautiful makeup product photography with professional styling:",
+  "fields": [
+    {
+      "id": "makeup_product",
+      "type": "image_upload",
+      "label": "Makeup Product",
+      "required": true
+    },
+    {
+      "id": "display_style",
+      "type": "dropdown",
+      "label": "Display Style",
+      "required": true,
+      "options": ["Clean Minimalist", "Colorful Artistic", "Luxury Premium", "Natural Organic", "Bold Dramatic"]
+    },
+    {
+      "id": "context_setting",
+      "type": "dropdown",
+      "label": "Context Setting",
+      "required": true,
+      "options": ["Product Only", "With Model", "Lifestyle Scene", "Beauty Flat Lay", "Professional Studio"]
+    },
+    {
+      "id": "visual_styles",
+      "type": "checkbox_group",
+      "label": "Visual Styles",
+      "required": false,
+      "options": ["Close-up Detail", "Collection Display", "Application Demo", "Before/After", "Artistic Composition"]
+    },
+    {
+      "id": "brand_aesthetic",
+      "type": "textarea",
+      "label": "Brand Aesthetic",
+      "required": false,
+      "placeholder": "Describe the brand style, target audience, and visual preferences..."
+    }
+  ]
+}

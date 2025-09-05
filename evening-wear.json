@@ -1,0 +1,58 @@
+{
+  "id": "evening-wear",
+  "name": "Evening Wear",
+  "description": "Elegant evening gowns and formal dresses",
+  "icon": "Sparkles",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate glamorous evening wear photography with sophisticated elegance and formal occasion appeal:",
+  "fields": [
+    {
+      "id": "evening_gown",
+      "type": "image_upload",
+      "label": "Evening Gown/Dress",
+      "required": true
+    },
+    {
+      "id": "formal_occasion",
+      "type": "dropdown",
+      "label": "Formal Occasion",
+      "required": true,
+      "options": ["Gala Event", "Wedding Reception", "Awards Ceremony", "Opera Night", "Charity Ball", "Anniversary Dinner", "Other"]
+    },
+    {
+      "id": "elegance_setting",
+      "type": "dropdown",
+      "label": "Elegance Setting",
+      "required": true,
+      "options": ["Grand Ballroom", "Luxury Hotel", "Opera House", "Elegant Restaurant", "Mansion Interior", "Red Carpet", "Other"]
+    },
+    {
+      "id": "glamour_mood",
+      "type": "dropdown",
+      "label": "Glamour Mood",
+      "required": true,
+      "options": ["Classic Hollywood", "Modern Sophistication", "Romantic Elegance", "Dramatic Glamour", "Timeless Grace", "Other"]
+    },
+    {
+      "id": "elegant_poses",
+      "type": "checkbox_group",
+      "label": "Elegant Poses",
+      "required": false,
+      "options": ["Red Carpet Pose", "Graceful Standing", "Elegant Sitting", "Staircase Descent", "Dancing Motion", "Portrait Elegance"]
+    },
+    {
+      "id": "formal_styling",
+      "type": "checkbox_group",
+      "label": "Formal Styling",
+      "required": false,
+      "options": ["Statement Jewelry", "Evening Clutch", "Formal Heels", "Elegant Updo", "Dramatic Makeup", "Luxury Wrap"]
+    },
+    {
+      "id": "glamour_vision",
+      "type": "textarea",
+      "label": "Glamour Vision",
+      "required": false,
+      "placeholder": "Describe the elegance, sophistication, or glamorous confidence this evening wear should embody..."
+    }
+  ]
+}

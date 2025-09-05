@@ -1,0 +1,44 @@
+{
+  "id": "furniture",
+  "name": "Furniture",
+  "description": "Interior design and furniture showcase photography",
+  "icon": "Armchair",
+  "category": "Home & Living",
+  "baseInstructions": "Generate professional furniture photography with interior design appeal:",
+  "fields": [
+    {
+      "id": "furniture_piece",
+      "type": "image_upload",
+      "label": "Furniture Piece",
+      "required": true
+    },
+    {
+      "id": "room_setting",
+      "type": "dropdown",
+      "label": "Room Setting",
+      "required": true,
+      "options": ["Modern Living Room", "Cozy Bedroom", "Elegant Dining", "Home Office", "Outdoor Patio", "Minimalist Space"]
+    },
+    {
+      "id": "design_style",
+      "type": "dropdown",
+      "label": "Design Style",
+      "required": true,
+      "options": ["Modern Contemporary", "Scandinavian", "Industrial", "Bohemian", "Traditional Classic", "Mid-Century"]
+    },
+    {
+      "id": "photography_approaches",
+      "type": "checkbox_group",
+      "label": "Photography Approaches",
+      "required": false,
+      "options": ["Room Context", "Product Isolation", "Lifestyle Scene", "Detail Close-up", "Multiple Angles"]
+    },
+    {
+      "id": "design_vision",
+      "type": "textarea",
+      "label": "Design Vision",
+      "required": false,
+      "placeholder": "Describe the interior style, mood, and atmosphere you want to create..."
+    }
+  ]
+}

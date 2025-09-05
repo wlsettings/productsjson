@@ -1,0 +1,44 @@
+{
+  "id": "watches",
+  "name": "Watches",
+  "description": "Luxury watch photography and product displays",
+  "icon": "Clock",
+  "category": "Jewelry & Accessories",
+  "baseInstructions": "Generate premium watch photography with luxury appeal and precise detail:",
+  "fields": [
+    {
+      "id": "watch_reference",
+      "type": "image_upload",
+      "label": "Watch Reference",
+      "required": true
+    },
+    {
+      "id": "display_surface",
+      "type": "dropdown",
+      "label": "Display Surface",
+      "required": true,
+      "options": ["Luxury Cushion", "Marble Block", "Wooden Stand", "Glass Surface", "Velvet Display"]
+    },
+    {
+      "id": "presentation_context",
+      "type": "dropdown",
+      "label": "Presentation Context",
+      "required": true,
+      "options": ["Product Photography", "Wrist Model", "Lifestyle Setting", "Technical Display"]
+    },
+    {
+      "id": "photography_angles",
+      "type": "checkbox_group",
+      "label": "Photography Angles",
+      "required": false,
+      "options": ["Face View", "Side Profile", "Crown Detail", "Strap Close-up", "Movement Shot"]
+    },
+    {
+      "id": "styling_preferences",
+      "type": "textarea",
+      "label": "Styling Preferences",
+      "required": false,
+      "placeholder": "Describe lighting, mood, or specific details to emphasize..."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "automotive",
+  "name": "Automotive",
+  "description": "Car accessories and automotive product photography",
+  "icon": "Car",
+  "category": "Automotive",
+  "baseInstructions": "Create professional automotive product photography with performance appeal:",
+  "fields": [
+    {
+      "id": "auto_product",
+      "type": "image_upload",
+      "label": "Automotive Product",
+      "required": true
+    },
+    {
+      "id": "automotive_setting",
+      "type": "dropdown",
+      "label": "Automotive Setting",
+      "required": true,
+      "options": ["Garage Workshop", "Professional Studio", "Car Interior", "Outdoor Driveway", "Racing Track"]
+    },
+    {
+      "id": "usage_scenario",
+      "type": "dropdown",
+      "label": "Usage Scenario",
+      "required": true,
+      "options": ["Product Installation", "Performance Enhancement", "Maintenance Care", "Style Upgrade", "Safety Feature"]
+    },
+    {
+      "id": "presentation_styles",
+      "type": "checkbox_group",
+      "label": "Presentation Styles",
+      "required": false,
+      "options": ["Technical Detail", "Installation Process", "Performance Demo", "Before/After", "Professional Review"]
+    },
+    {
+      "id": "performance_story",
+      "type": "textarea",
+      "label": "Performance Story",
+      "required": false,
+      "placeholder": "Describe the automotive benefits or performance improvements..."
+    }
+  ]
+}

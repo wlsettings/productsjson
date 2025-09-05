@@ -1,0 +1,64 @@
+{
+  "id": "kurti",
+  "name": "Kurti",
+  "description": "Modern kurti and Indo-western wear photography",
+  "icon": "Shirt",
+  "category": "Indian Traditional Wear",
+  "baseInstructions": "Generate stylish kurti photography blending traditional and contemporary fashion:",
+  "fields": [
+    {
+      "id": "kurti_design",
+      "type": "image_upload",
+      "label": "Kurti Design",
+      "required": true
+    },
+    {
+      "id": "bottom_wear",
+      "type": "image_upload",
+      "label": "Bottom Wear (Leggings/Jeans/Palazzo)",
+      "required": false
+    },
+    {
+      "id": "kurti_length",
+      "type": "dropdown",
+      "label": "Kurti Length",
+      "required": true,
+      "options": ["Short Length", "Medium Length", "Long Length", "Asymmetrical", "High-Low"]
+    },
+    {
+      "id": "wearing_occasion",
+      "type": "dropdown",
+      "label": "Wearing Occasion",
+      "required": true,
+      "options": ["Casual Daily", "Office Wear", "College/University", "Shopping Outing", "Lunch Date", "Light Festival"]
+    },
+    {
+      "id": "styling_environment",
+      "type": "dropdown",
+      "label": "Styling Environment",
+      "required": true,
+      "options": ["Urban Modern", "Cafe Setting", "Home Casual", "Office Space", "Outdoor Casual", "Studio Clean"]
+    },
+    {
+      "id": "fashion_poses",
+      "type": "checkbox_group",
+      "label": "Fashion Poses",
+      "required": false,
+      "options": ["Casual Standing", "Confident Walk", "Sitting Relaxed", "Hands in Pockets", "Twirling Motion", "Leaning Casual"]
+    },
+    {
+      "id": "styling_approaches",
+      "type": "checkbox_group",
+      "label": "Styling Approaches",
+      "required": false,
+      "options": ["Indo-Western Fusion", "Traditional Touch", "Modern Minimalist", "Boho Chic", "Professional Look", "Casual Comfort"]
+    },
+    {
+      "id": "fashion_story",
+      "type": "textarea",
+      "label": "Fashion Story",
+      "required": false,
+      "placeholder": "Describe the modern Indian woman's lifestyle and fashion preferences this kurti represents..."
+    }
+  ]
+}

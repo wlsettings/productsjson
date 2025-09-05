@@ -1,0 +1,44 @@
+{
+  "id": "art-supplies",
+  "name": "Art Supplies",
+  "description": "Creative materials and artistic tools photography",
+  "icon": "Paintbrush",
+  "category": "Arts & Crafts",
+  "baseInstructions": "Create inspiring art supplies photography with creative and artistic appeal:",
+  "fields": [
+    {
+      "id": "art_material",
+      "type": "image_upload",
+      "label": "Art Supply",
+      "required": true
+    },
+    {
+      "id": "creative_workspace",
+      "type": "dropdown",
+      "label": "Creative Workspace",
+      "required": true,
+      "options": ["Artist Studio", "Home Craft Room", "Outdoor Sketching", "Art Class", "Professional Setup"]
+    },
+    {
+      "id": "artistic_context",
+      "type": "dropdown",
+      "label": "Artistic Context",
+      "required": true,
+      "options": ["Product Display", "In Creative Use", "With Artwork", "Learning Scene", "Professional Demo"]
+    },
+    {
+      "id": "creative_presentations",
+      "type": "checkbox_group",
+      "label": "Creative Presentations",
+      "required": false,
+      "options": ["Product Focus", "Creative Process", "Finished Artwork", "Multiple Supplies", "Artistic Arrangement"]
+    },
+    {
+      "id": "artistic_inspiration",
+      "type": "textarea",
+      "label": "Artistic Inspiration",
+      "required": false,
+      "placeholder": "Describe the creative projects or artistic vision these supplies enable..."
+    }
+  ]
+}

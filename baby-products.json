@@ -1,0 +1,44 @@
+{
+  "id": "baby-products",
+  "name": "Baby Products",
+  "description": "Baby care and infant product photography",
+  "icon": "Baby",
+  "category": "Kids & Family",
+  "baseInstructions": "Generate tender baby product photography with safety and care appeal:",
+  "fields": [
+    {
+      "id": "baby_product",
+      "type": "image_upload",
+      "label": "Baby Product",
+      "required": true
+    },
+    {
+      "id": "nursery_setting",
+      "type": "dropdown",
+      "label": "Nursery Setting",
+      "required": true,
+      "options": ["Cozy Nursery", "Family Home", "Baby Care Area", "Outdoor Family", "Professional Care"]
+    },
+    {
+      "id": "care_context",
+      "type": "dropdown",
+      "label": "Care Context",
+      "required": true,
+      "options": ["Product Display", "Baby Using", "Parent Care", "Family Moment", "Safety Demo"]
+    },
+    {
+      "id": "family_presentations",
+      "type": "checkbox_group",
+      "label": "Family Presentations",
+      "required": false,
+      "options": ["Product Focus", "Baby Interaction", "Parent Care", "Family Bonding", "Safety Features"]
+    },
+    {
+      "id": "parental_care",
+      "type": "textarea",
+      "label": "Parental Care",
+      "required": false,
+      "placeholder": "Describe the safety, comfort, or developmental benefits for babies..."
+    }
+  ]
+}

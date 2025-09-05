@@ -1,0 +1,44 @@
+{
+  "id": "musical-instruments",
+  "name": "Musical Instruments",
+  "description": "Musical instruments and audio equipment photography",
+  "icon": "Music",
+  "category": "Music & Audio",
+  "baseInstructions": "Generate beautiful musical instrument photography with artistic and performance appeal:",
+  "fields": [
+    {
+      "id": "instrument",
+      "type": "image_upload",
+      "label": "Musical Instrument",
+      "required": true
+    },
+    {
+      "id": "musical_setting",
+      "type": "dropdown",
+      "label": "Musical Setting",
+      "required": true,
+      "options": ["Recording Studio", "Concert Stage", "Home Practice", "Music School", "Outdoor Performance"]
+    },
+    {
+      "id": "performance_context",
+      "type": "dropdown",
+      "label": "Performance Context",
+      "required": true,
+      "options": ["Product Display", "Being Played", "Musical Performance", "Learning Scene", "Professional Setup"]
+    },
+    {
+      "id": "musical_presentations",
+      "type": "checkbox_group",
+      "label": "Musical Presentations",
+      "required": false,
+      "options": ["Instrument Focus", "Performance Action", "Detail Close-up", "Multiple Instruments", "Musician Context"]
+    },
+    {
+      "id": "musical_story",
+      "type": "textarea",
+      "label": "Musical Story",
+      "required": false,
+      "placeholder": "Describe the musical genre, performance style, or emotional connection..."
+    }
+  ]
+}

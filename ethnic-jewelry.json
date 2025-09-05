@@ -1,0 +1,65 @@
+{
+  "id": "ethnic-jewelry",
+  "name": "Ethnic Jewelry",
+  "description": "Traditional Indian jewelry and ornaments photography",
+  "icon": "Sparkles",
+  "category": "Indian Traditional Accessories",
+  "baseInstructions": "Generate exquisite traditional Indian jewelry photography with cultural richness and elegance:",
+  "fields": [
+    {
+      "id": "jewelry_piece",
+      "type": "image_upload",
+      "label": "Jewelry Piece",
+      "required": true
+    },
+    {
+      "id": "jewelry_category",
+      "type": "dropdown",
+      "label": "Jewelry Category",
+      "required": true,
+      "options": ["Necklace Set", "Earrings", "Bangles/Kadas", "Maang Tikka", "Nose Ring", "Anklets", "Rings", "Armlets"]
+    },
+    {
+      "id": "traditional_style",
+      "type": "dropdown",
+      "label": "Traditional Style",
+      "required": true,
+      "options": ["Kundan Work", "Meenakari", "Temple Jewelry", "Antique Gold", "Silver Traditional", "Polki Diamonds", "Gemstone Studded"]
+    },
+    {
+      "id": "cultural_setting",
+      "type": "dropdown",
+      "label": "Cultural Setting",
+      "required": true,
+      "options": ["Royal Palace", "Traditional Haveli", "Temple Architecture", "Heritage Museum", "Luxury Velvet", "Marble Display"]
+    },
+    {
+      "id": "wearing_context",
+      "type": "dropdown",
+      "label": "Wearing Context",
+      "required": true,
+      "options": ["Bridal Wear", "Festival Jewelry", "Product Display", "Model Wearing", "Traditional Dance", "Cultural Ceremony"]
+    },
+    {
+      "id": "jewelry_presentations",
+      "type": "checkbox_group",
+      "label": "Jewelry Presentations",
+      "required": false,
+      "options": ["Close-up Detail", "Full Set Display", "Model Wearing", "Flat Lay Arrangement", "Cultural Context", "Craftsmanship Focus"]
+    },
+    {
+      "id": "traditional_elements",
+      "type": "checkbox_group",
+      "label": "Traditional Elements",
+      "required": false,
+      "options": ["Religious Motifs", "Floral Patterns", "Peacock Designs", "Geometric Patterns", "Royal Symbols", "Cultural Significance"]
+    },
+    {
+      "id": "heritage_story",
+      "type": "textarea",
+      "label": "Heritage Story",
+      "required": false,
+      "placeholder": "Describe the cultural significance, craftsmanship, or traditional value of this jewelry..."
+    }
+  ]
+}

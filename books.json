@@ -1,0 +1,44 @@
+{
+  "id": "books",
+  "name": "Books",
+  "description": "Book cover design and literary photography",
+  "icon": "Book",
+  "category": "Publishing & Media",
+  "baseInstructions": "Generate compelling book photography with literary and artistic appeal:",
+  "fields": [
+    {
+      "id": "book_reference",
+      "type": "image_upload",
+      "label": "Book Reference",
+      "required": true
+    },
+    {
+      "id": "literary_setting",
+      "type": "dropdown",
+      "label": "Literary Setting",
+      "required": true,
+      "options": ["Cozy Reading Nook", "Library Atmosphere", "Coffee Shop", "Outdoor Reading", "Minimalist Display"]
+    },
+    {
+      "id": "presentation_mood",
+      "type": "dropdown",
+      "label": "Presentation Mood",
+      "required": true,
+      "options": ["Intellectual", "Cozy Comfort", "Adventure Spirit", "Romantic", "Professional Academic"]
+    },
+    {
+      "id": "composition_styles",
+      "type": "checkbox_group",
+      "label": "Composition Styles",
+      "required": false,
+      "options": ["Cover Focus", "Reading Scene", "Book Collection", "With Props", "Atmospheric Mood"]
+    },
+    {
+      "id": "literary_atmosphere",
+      "type": "textarea",
+      "label": "Literary Atmosphere",
+      "required": false,
+      "placeholder": "Describe the genre, mood, or reading experience you want to convey..."
+    }
+  ]
+}

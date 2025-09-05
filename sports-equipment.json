@@ -1,0 +1,44 @@
+{
+  "id": "sports-equipment",
+  "name": "Sports Equipment",
+  "description": "Athletic gear and sports equipment photography",
+  "icon": "Dumbbell",
+  "category": "Sports & Fitness",
+  "baseInstructions": "Generate dynamic sports equipment photography with athletic energy:",
+  "fields": [
+    {
+      "id": "sports_gear",
+      "type": "image_upload",
+      "label": "Sports Equipment",
+      "required": true
+    },
+    {
+      "id": "athletic_setting",
+      "type": "dropdown",
+      "label": "Athletic Setting",
+      "required": true,
+      "options": ["Gym Environment", "Outdoor Field", "Home Workout", "Professional Stadium", "Training Facility"]
+    },
+    {
+      "id": "action_context",
+      "type": "dropdown",
+      "label": "Action Context",
+      "required": true,
+      "options": ["Product Display", "In Action", "Training Scene", "Competition Ready", "Lifestyle Fitness"]
+    },
+    {
+      "id": "photography_angles",
+      "type": "checkbox_group",
+      "label": "Photography Angles",
+      "required": false,
+      "options": ["Product Focus", "Action Shot", "Detail Close-up", "Multiple Equipment", "Athlete Context"]
+    },
+    {
+      "id": "athletic_story",
+      "type": "textarea",
+      "label": "Athletic Story",
+      "required": false,
+      "placeholder": "Describe the sport, performance goals, or fitness journey you want to showcase..."
+    }
+  ]
+}

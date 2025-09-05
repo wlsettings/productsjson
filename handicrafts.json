@@ -1,0 +1,65 @@
+{
+  "id": "handicrafts",
+  "name": "Handicrafts",
+  "description": "Traditional Indian handicrafts and artisan products photography",
+  "icon": "Paintbrush",
+  "category": "Indian Arts & Crafts",
+  "baseInstructions": "Create beautiful Indian handicrafts photography showcasing traditional artistry and cultural heritage:",
+  "fields": [
+    {
+      "id": "handicraft_item",
+      "type": "image_upload",
+      "label": "Handicraft Item",
+      "required": true
+    },
+    {
+      "id": "craft_category",
+      "type": "dropdown",
+      "label": "Craft Category",
+      "required": true,
+      "options": ["Pottery & Ceramics", "Wooden Crafts", "Metal Work", "Textile Art", "Paper Crafts", "Stone Carving", "Bamboo Crafts"]
+    },
+    {
+      "id": "regional_origin",
+      "type": "dropdown",
+      "label": "Regional Origin",
+      "required": true,
+      "options": ["Rajasthani Craft", "Bengali Art", "South Indian", "Gujarati Work", "Kashmiri Craft", "Punjabi Art", "General Indian"]
+    },
+    {
+      "id": "cultural_setting",
+      "type": "dropdown",
+      "label": "Cultural Setting",
+      "required": true,
+      "options": ["Artisan Workshop", "Traditional Home", "Heritage Museum", "Craft Fair", "Cultural Center", "Modern Display"]
+    },
+    {
+      "id": "usage_context",
+      "type": "dropdown",
+      "label": "Usage Context",
+      "required": true,
+      "options": ["Home Decoration", "Religious Use", "Gift Item", "Functional Use", "Art Collection", "Cultural Display"]
+    },
+    {
+      "id": "craft_presentations",
+      "type": "checkbox_group",
+      "label": "Craft Presentations",
+      "required": false,
+      "options": ["Artisan Making", "Finished Product", "Detail Close-up", "Collection Display", "Usage Context", "Cultural Setting"]
+    },
+    {
+      "id": "artistic_elements",
+      "type": "checkbox_group",
+      "label": "Artistic Elements",
+      "required": false,
+      "options": ["Traditional Patterns", "Hand Painting", "Carving Details", "Texture Work", "Color Combinations", "Cultural Motifs"]
+    },
+    {
+      "id": "artisan_story",
+      "type": "textarea",
+      "label": "Artisan Story",
+      "required": false,
+      "placeholder": "Describe the traditional craft technique, cultural significance, or artisan skill involved..."
+    }
+  ]
+}

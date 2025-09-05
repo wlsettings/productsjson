@@ -1,0 +1,70 @@
+{
+  "id": "salwar-kameez",
+  "name": "Salwar Kameez",
+  "description": "Traditional salwar kameez and churidar photography with authentic styling",
+  "icon": "Shirt",
+  "category": "Indian Traditional Wear",
+  "baseInstructions": "Create authentic salwar kameez photography with traditional Indian styling and cultural elegance:",
+  "fields": [
+    {
+      "id": "kameez_top",
+      "type": "image_upload",
+      "label": "Kameez (Top)",
+      "required": true
+    },
+    {
+      "id": "salwar_bottom",
+      "type": "image_upload",
+      "label": "Salwar/Churidar (Bottom)",
+      "required": false
+    },
+    {
+      "id": "dupatta_scarf",
+      "type": "image_upload",
+      "label": "Dupatta (Scarf)",
+      "required": false
+    },
+    {
+      "id": "outfit_style",
+      "type": "dropdown",
+      "label": "Outfit Style",
+      "required": true,
+      "options": ["Anarkali Suit", "Straight Cut Suit", "Churidar Set", "Palazzo Suit", "Sharara Set", "Gharara Set"]
+    },
+    {
+      "id": "occasion_type",
+      "type": "dropdown",
+      "label": "Occasion Type",
+      "required": true,
+      "options": ["Daily Wear", "Office Formal", "Festival Wear", "Wedding Guest", "Party Function", "Religious Ceremony"]
+    },
+    {
+      "id": "cultural_setting",
+      "type": "dropdown",
+      "label": "Cultural Setting",
+      "required": true,
+      "options": ["Traditional Courtyard", "Modern Indian Home", "Festival Venue", "Heritage Location", "Studio Setup", "Outdoor Garden"]
+    },
+    {
+      "id": "styling_poses",
+      "type": "checkbox_group",
+      "label": "Styling Poses",
+      "required": false,
+      "options": ["Standing Portrait", "Sitting Graceful", "Dupatta Flow", "Traditional Dance Pose", "Walking Elegant", "Hands on Waist"]
+    },
+    {
+      "id": "photography_angles",
+      "type": "checkbox_group",
+      "label": "Photography Angles",
+      "required": false,
+      "options": ["Full Length", "Three Quarter", "Upper Body", "Dupatta Detail", "Embroidery Close-up", "Side Profile"]
+    },
+    {
+      "id": "traditional_elements",
+      "type": "textarea",
+      "label": "Traditional Elements",
+      "required": false,
+      "placeholder": "Describe specific embroidery, prints, regional styles, or traditional details to highlight..."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "jumpsuits",
+  "name": "Jumpsuits",
+  "description": "One-piece jumpsuits and rompers for effortless style",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create chic jumpsuit photography with effortless style and modern fashion appeal:",
+  "fields": [
+    {
+      "id": "jumpsuit_design",
+      "type": "image_upload",
+      "label": "Jumpsuit Design",
+      "required": true
+    },
+    {
+      "id": "jumpsuit_style",
+      "type": "dropdown",
+      "label": "Jumpsuit Style",
+      "required": true,
+      "options": ["Wide Leg", "Fitted", "Culotte Style", "Romper Short", "Palazzo Jumpsuit", "Utility Style", "Other"]
+    },
+    {
+      "id": "style_occasion",
+      "type": "dropdown",
+      "label": "Style Occasion",
+      "required": true,
+      "options": ["Casual Chic", "Office Alternative", "Evening Out", "Vacation Wear", "Brunch Style", "Party Ready", "Other"]
+    },
+    {
+      "id": "fashion_setting",
+      "type": "dropdown",
+      "label": "Fashion Setting",
+      "required": true,
+      "options": ["City Street", "Rooftop Bar", "Garden Brunch", "Beach Resort", "Art Gallery", "Cafe Terrace", "Other"]
+    },
+    {
+      "id": "jumpsuit_poses",
+      "type": "checkbox_group",
+      "label": "Jumpsuit Poses",
+      "required": false,
+      "options": ["Standing Confident", "Walking Stride", "Sitting Elegant", "Hands on Waist", "Casual Lean", "Movement Flow"]
+    },
+    {
+      "id": "effortless_styling",
+      "type": "checkbox_group",
+      "label": "Effortless Styling",
+      "required": false,
+      "options": ["Statement Belt", "Layered Jewelry", "Denim Jacket", "Heeled Sandals", "Crossbody Bag", "Minimal Accessories"]
+    },
+    {
+      "id": "style_vision",
+      "type": "textarea",
+      "label": "Style Vision",
+      "required": false,
+      "placeholder": "Describe the effortless chic, versatility, or modern appeal this jumpsuit should showcase..."
+    }
+  ]
+}

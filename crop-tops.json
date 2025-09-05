@@ -1,0 +1,64 @@
+{
+  "id": "crop-tops",
+  "name": "Crop Tops",
+  "description": "Trendy crop tops and midriff-baring fashion photography",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate stylish crop top photography with modern fashion appeal and trendy styling:",
+  "fields": [
+    {
+      "id": "crop_top_design",
+      "type": "image_upload",
+      "label": "Crop Top Design",
+      "required": true
+    },
+    {
+      "id": "bottom_pairing",
+      "type": "image_upload",
+      "label": "Bottom Wear (Jeans/Skirt/Shorts)",
+      "required": false
+    },
+    {
+      "id": "crop_style",
+      "type": "dropdown",
+      "label": "Crop Style",
+      "required": true,
+      "options": ["Basic Crop", "Tie-Front", "Wrap Style", "Off-Shoulder", "Halter Neck", "Bandeau", "Other"]
+    },
+    {
+      "id": "fashion_setting",
+      "type": "dropdown",
+      "label": "Fashion Setting",
+      "required": true,
+      "options": ["Street Style", "Beach Vibes", "Party Night", "Casual Day", "Festival Look", "Gym Wear", "Other"]
+    },
+    {
+      "id": "styling_mood",
+      "type": "dropdown",
+      "label": "Styling Mood",
+      "required": true,
+      "options": ["Casual Chic", "Edgy Cool", "Boho Free", "Sporty Active", "Glamorous", "Minimalist", "Other"]
+    },
+    {
+      "id": "photography_styles",
+      "type": "checkbox_group",
+      "label": "Photography Styles",
+      "required": false,
+      "options": ["Full Body Shot", "Upper Body Focus", "Side Profile", "Back View", "Action Pose", "Sitting Casual"]
+    },
+    {
+      "id": "styling_elements",
+      "type": "checkbox_group",
+      "label": "Styling Elements",
+      "required": false,
+      "options": ["Layered Jewelry", "High Waisted Bottom", "Denim Jacket", "Sneakers", "Heels", "Sunglasses"]
+    },
+    {
+      "id": "fashion_vision",
+      "type": "textarea",
+      "label": "Fashion Vision",
+      "required": false,
+      "placeholder": "Describe the style vibe, occasion, or fashion statement you want to create..."
+    }
+  ]
+}

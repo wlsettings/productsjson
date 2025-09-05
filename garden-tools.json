@@ -1,0 +1,44 @@
+{
+  "id": "garden-tools",
+  "name": "Garden Tools",
+  "description": "Gardening equipment and outdoor tools photography",
+  "icon": "Flower",
+  "category": "Garden & Outdoor",
+  "baseInstructions": "Create appealing garden tools photography with outdoor and nature appeal:",
+  "fields": [
+    {
+      "id": "garden_tool",
+      "type": "image_upload",
+      "label": "Garden Tool",
+      "required": true
+    },
+    {
+      "id": "garden_environment",
+      "type": "dropdown",
+      "label": "Garden Environment",
+      "required": true,
+      "options": ["Flower Garden", "Vegetable Patch", "Greenhouse", "Tool Shed", "Outdoor Workspace"]
+    },
+    {
+      "id": "gardening_activity",
+      "type": "dropdown",
+      "label": "Gardening Activity",
+      "required": true,
+      "options": ["Tool Display", "Active Gardening", "Planting Scene", "Maintenance Work", "Harvest Time"]
+    },
+    {
+      "id": "garden_presentations",
+      "type": "checkbox_group",
+      "label": "Garden Presentations",
+      "required": false,
+      "options": ["Product Focus", "In Use Action", "Garden Context", "Multiple Tools", "Seasonal Gardening"]
+    },
+    {
+      "id": "gardening_passion",
+      "type": "textarea",
+      "label": "Gardening Passion",
+      "required": false,
+      "placeholder": "Describe the gardening goals or outdoor lifestyle you want to showcase..."
+    }
+  ]
+}

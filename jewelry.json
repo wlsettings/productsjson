@@ -1,0 +1,44 @@
+{
+  "id": "jewelry",
+  "name": "Jewelry",
+  "description": "Create stunning jewelry photography and product shots",
+  "icon": "Gem",
+  "category": "Jewelry & Accessories",
+  "baseInstructions": "Generate high-quality, professional jewelry photography with elegant styling and perfect lighting:",
+  "fields": [
+    {
+      "id": "jewelry_piece",
+      "type": "image_upload",
+      "label": "Jewelry Piece",
+      "required": true
+    },
+    {
+      "id": "background_setting",
+      "type": "dropdown",
+      "label": "Background Setting",
+      "required": true,
+      "options": ["Luxury Velvet", "Marble Surface", "Wooden Display", "Mirror Reflection", "Soft Fabric", "Studio White"]
+    },
+    {
+      "id": "lighting_style",
+      "type": "dropdown",
+      "label": "Lighting Style",
+      "required": true,
+      "options": ["Soft Natural", "Dramatic Studio", "Golden Hour", "Bright Commercial", "Moody Ambient"]
+    },
+    {
+      "id": "presentation_angles",
+      "type": "checkbox_group",
+      "label": "Presentation Angles",
+      "required": false,
+      "options": ["Close-up Detail", "Full Piece View", "Wearing Model", "Flat Lay", "Angled Display"]
+    },
+    {
+      "id": "styling_notes",
+      "type": "textarea",
+      "label": "Styling Instructions",
+      "required": false,
+      "placeholder": "Describe specific styling, mood, or presentation details..."
+    }
+  ]
+}

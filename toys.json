@@ -1,0 +1,44 @@
+{
+  "id": "toys",
+  "name": "Toys",
+  "description": "Children's toys and educational products photography",
+  "icon": "Gamepad2",
+  "category": "Kids & Family",
+  "baseInstructions": "Create engaging toy photography with playful and educational appeal:",
+  "fields": [
+    {
+      "id": "toy_product",
+      "type": "image_upload",
+      "label": "Toy Product",
+      "required": true
+    },
+    {
+      "id": "play_environment",
+      "type": "dropdown",
+      "label": "Play Environment",
+      "required": true,
+      "options": ["Playroom", "Outdoor Playground", "Educational Setting", "Family Home", "Creative Studio"]
+    },
+    {
+      "id": "interaction_style",
+      "type": "dropdown",
+      "label": "Interaction Style",
+      "required": true,
+      "options": ["Product Showcase", "Child Playing", "Educational Use", "Family Time", "Creative Play"]
+    },
+    {
+      "id": "presentation_approaches",
+      "type": "checkbox_group",
+      "label": "Presentation Approaches",
+      "required": false,
+      "options": ["Product Focus", "Play Action", "Educational Context", "Multiple Toys", "Developmental Benefits"]
+    },
+    {
+      "id": "educational_value",
+      "type": "textarea",
+      "label": "Educational Value",
+      "required": false,
+      "placeholder": "Describe the learning benefits or developmental aspects of the toy..."
+    }
+  ]
+}

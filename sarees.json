@@ -1,0 +1,77 @@
+{
+  "id": "sarees",
+  "name": "Sarees",
+  "description": "Traditional Indian saree photography with elegant draping and styling",
+  "icon": "Shirt",
+  "category": "Indian Traditional Wear",
+  "baseInstructions": "Generate beautiful traditional Indian saree photography with elegant draping and cultural authenticity:",
+  "fields": [
+    {
+      "id": "saree_fabric",
+      "type": "image_upload",
+      "label": "Saree Fabric/Design",
+      "required": true
+    },
+    {
+      "id": "saree_pallu",
+      "type": "image_upload",
+      "label": "Saree Pallu (Border Design)",
+      "required": false
+    },
+    {
+      "id": "blouse_design",
+      "type": "image_upload",
+      "label": "Blouse Design",
+      "required": false
+    },
+    {
+      "id": "draping_style",
+      "type": "dropdown",
+      "label": "Draping Style",
+      "required": true,
+      "options": ["Nivi Style", "Bengali Style", "Gujarati Style", "Maharashtrian Style", "South Indian Style", "Modern Contemporary"]
+    },
+    {
+      "id": "occasion_setting",
+      "type": "dropdown",
+      "label": "Occasion Setting",
+      "required": true,
+      "options": ["Wedding Ceremony", "Festival Celebration", "Formal Event", "Casual Wear", "Party Function", "Traditional Ceremony"]
+    },
+    {
+      "id": "background_setting",
+      "type": "dropdown",
+      "label": "Background Setting",
+      "required": true,
+      "options": ["Traditional Indian Interior", "Palace Architecture", "Garden Setting", "Studio Backdrop", "Heritage Building", "Modern Elegant"]
+    },
+    {
+      "id": "model_presentation",
+      "type": "dropdown",
+      "label": "Model Presentation",
+      "required": true,
+      "options": ["Indian Model", "Product Display Only", "Mannequin Display", "Flat Lay Styling"]
+    },
+    {
+      "id": "photography_poses",
+      "type": "checkbox_group",
+      "label": "Photography Poses",
+      "required": false,
+      "options": ["Standing Graceful", "Sitting Traditional", "Walking Elegant", "Pallu Display", "Full Length Portrait", "Close-up Details"]
+    },
+    {
+      "id": "styling_accessories",
+      "type": "checkbox_group",
+      "label": "Styling Accessories",
+      "required": false,
+      "options": ["Traditional Jewelry", "Hair Accessories", "Bangles & Bracelets", "Footwear", "Clutch/Potli", "Flowers"]
+    },
+    {
+      "id": "cultural_notes",
+      "type": "textarea",
+      "label": "Cultural & Styling Notes",
+      "required": false,
+      "placeholder": "Describe specific cultural elements, regional styles, or traditional details you want to emphasize..."
+    }
+  ]
+}

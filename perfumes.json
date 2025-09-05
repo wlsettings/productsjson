@@ -1,0 +1,44 @@
+{
+  "id": "perfumes",
+  "name": "Perfumes",
+  "description": "Elegant perfume bottle photography and branding",
+  "icon": "Sparkles",
+  "category": "Beauty & Cosmetics",
+  "baseInstructions": "Generate luxurious perfume photography with elegant and sophisticated styling:",
+  "fields": [
+    {
+      "id": "perfume_bottle",
+      "type": "image_upload",
+      "label": "Perfume Bottle",
+      "required": true
+    },
+    {
+      "id": "backdrop",
+      "type": "dropdown",
+      "label": "Backdrop",
+      "required": true,
+      "options": ["Luxury Marble", "Soft Silk", "Mirror Surface", "Floral Background", "Minimalist White", "Golden Accent"]
+    },
+    {
+      "id": "mood_setting",
+      "type": "dropdown",
+      "label": "Mood Setting",
+      "required": true,
+      "options": ["Romantic Elegance", "Modern Luxury", "Classic Sophistication", "Fresh & Clean", "Mysterious Allure"]
+    },
+    {
+      "id": "composition_styles",
+      "type": "checkbox_group",
+      "label": "Composition Styles",
+      "required": false,
+      "options": ["Product Focus", "Lifestyle Scene", "Artistic Arrangement", "Multiple Bottles", "With Accessories"]
+    },
+    {
+      "id": "brand_vision",
+      "type": "textarea",
+      "label": "Brand Vision",
+      "required": false,
+      "placeholder": "Describe the brand personality and visual style you want to convey..."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kitchenware",
+  "name": "Kitchenware",
+  "description": "Kitchen products and culinary equipment photography",
+  "icon": "ChefHat",
+  "category": "Home & Living",
+  "baseInstructions": "Generate appealing kitchenware photography with culinary and lifestyle context:",
+  "fields": [
+    {
+      "id": "kitchen_product",
+      "type": "image_upload",
+      "label": "Kitchen Product",
+      "required": true
+    },
+    {
+      "id": "kitchen_setting",
+      "type": "dropdown",
+      "label": "Kitchen Setting",
+      "required": true,
+      "options": ["Modern Kitchen", "Rustic Farmhouse", "Professional Chef", "Cozy Home", "Minimalist Counter"]
+    },
+    {
+      "id": "usage_context",
+      "type": "dropdown",
+      "label": "Usage Context",
+      "required": true,
+      "options": ["Product Display", "In Use", "With Ingredients", "Cooking Scene", "Storage Setup"]
+    },
+    {
+      "id": "presentation_styles",
+      "type": "checkbox_group",
+      "label": "Presentation Styles",
+      "required": false,
+      "options": ["Clean Product Shot", "Cooking Action", "Ingredient Styling", "Kitchen Integration", "Multiple Items"]
+    },
+    {
+      "id": "culinary_story",
+      "type": "textarea",
+      "label": "Culinary Story",
+      "required": false,
+      "placeholder": "Describe the cooking story or kitchen lifestyle you want to showcase..."
+    }
+  ]
+}

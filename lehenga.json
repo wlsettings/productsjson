@@ -1,0 +1,70 @@
+{
+  "id": "lehenga",
+  "name": "Lehenga",
+  "description": "Bridal and festive lehenga photography with royal elegance",
+  "icon": "Shirt",
+  "category": "Indian Traditional Wear",
+  "baseInstructions": "Generate stunning lehenga photography with royal elegance and bridal grandeur:",
+  "fields": [
+    {
+      "id": "lehenga_skirt",
+      "type": "image_upload",
+      "label": "Lehenga Skirt",
+      "required": true
+    },
+    {
+      "id": "choli_blouse",
+      "type": "image_upload",
+      "label": "Choli (Blouse)",
+      "required": false
+    },
+    {
+      "id": "dupatta_veil",
+      "type": "image_upload",
+      "label": "Dupatta (Veil)",
+      "required": false
+    },
+    {
+      "id": "lehenga_occasion",
+      "type": "dropdown",
+      "label": "Occasion",
+      "required": true,
+      "options": ["Bridal Wedding", "Engagement Ceremony", "Sangeet Function", "Reception Party", "Festival Celebration", "Traditional Dance"]
+    },
+    {
+      "id": "royal_setting",
+      "type": "dropdown",
+      "label": "Royal Setting",
+      "required": true,
+      "options": ["Palace Interior", "Heritage Haveli", "Mandap Decoration", "Royal Garden", "Luxury Hotel", "Traditional Courtyard"]
+    },
+    {
+      "id": "bridal_mood",
+      "type": "dropdown",
+      "label": "Bridal Mood",
+      "required": true,
+      "options": ["Royal Elegance", "Traditional Grace", "Modern Bride", "Festive Joy", "Romantic Charm", "Regal Grandeur"]
+    },
+    {
+      "id": "bridal_poses",
+      "type": "checkbox_group",
+      "label": "Bridal Poses",
+      "required": false,
+      "options": ["Standing Royal", "Sitting Graceful", "Twirling Lehenga", "Dupatta Flow", "Traditional Mudra", "Bridal Portrait"]
+    },
+    {
+      "id": "jewelry_styling",
+      "type": "checkbox_group",
+      "label": "Jewelry & Styling",
+      "required": false,
+      "options": ["Heavy Bridal Jewelry", "Maang Tikka", "Necklace Sets", "Bangles & Kadas", "Nose Ring", "Hair Accessories"]
+    },
+    {
+      "id": "cultural_vision",
+      "type": "textarea",
+      "label": "Cultural Vision",
+      "required": false,
+      "placeholder": "Describe the regional style, embroidery work, or cultural significance you want to showcase..."
+    }
+  ]
+}

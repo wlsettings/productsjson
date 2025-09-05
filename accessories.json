@@ -1,0 +1,58 @@
+{
+  "id": "accessories",
+  "name": "Fashion Accessories",
+  "description": "Women's fashion accessories including belts, scarves, and bags",
+  "icon": "Heart",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create stylish fashion accessories photography with trendy appeal and styling versatility:",
+  "fields": [
+    {
+      "id": "accessory_item",
+      "type": "image_upload",
+      "label": "Fashion Accessory",
+      "required": true
+    },
+    {
+      "id": "accessory_category",
+      "type": "dropdown",
+      "label": "Accessory Category",
+      "required": true,
+      "options": ["Belt", "Scarf", "Hair Accessories", "Fashion Bag", "Statement Jewelry", "Tech Accessories", "Other"]
+    },
+    {
+      "id": "styling_context",
+      "type": "dropdown",
+      "label": "Styling Context",
+      "required": true,
+      "options": ["Outfit Accent", "Statement Piece", "Functional Style", "Seasonal Addition", "Trend Focus", "Other"]
+    },
+    {
+      "id": "fashion_environment",
+      "type": "dropdown",
+      "label": "Fashion Environment",
+      "required": true,
+      "options": ["Street Style", "Fashion Studio", "Lifestyle Scene", "Boutique Display", "Casual Setting", "Other"]
+    },
+    {
+      "id": "accessory_presentations",
+      "type": "checkbox_group",
+      "label": "Accessory Presentations",
+      "required": false,
+      "options": ["Product Focus", "Styled on Model", "Flat Lay Arrangement", "Lifestyle Context", "Detail Close-up", "Collection Display"]
+    },
+    {
+      "id": "styling_approaches",
+      "type": "checkbox_group",
+      "label": "Styling Approaches",
+      "required": false,
+      "options": ["Minimalist Chic", "Boho Layered", "Classic Elegant", "Trendy Modern", "Edgy Cool", "Romantic Soft"]
+    },
+    {
+      "id": "accessory_appeal",
+      "type": "textarea",
+      "label": "Accessory Appeal",
+      "required": false,
+      "placeholder": "Describe how this accessory completes an outfit or adds personality to a look..."
+    }
+  ]
+}

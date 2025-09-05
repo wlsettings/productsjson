@@ -1,0 +1,65 @@
+{
+  "id": "spices",
+  "name": "Spices",
+  "description": "Indian spices and masala photography with aromatic appeal",
+  "icon": "Coffee",
+  "category": "Indian Food & Spices",
+  "baseInstructions": "Generate vibrant Indian spices photography with aromatic and culinary appeal:",
+  "fields": [
+    {
+      "id": "spice_variety",
+      "type": "image_upload",
+      "label": "Spice Variety",
+      "required": true
+    },
+    {
+      "id": "spice_form",
+      "type": "dropdown",
+      "label": "Spice Form",
+      "required": true,
+      "options": ["Whole Spices", "Ground Powder", "Spice Blends", "Fresh Herbs", "Dried Ingredients", "Masala Mix"]
+    },
+    {
+      "id": "kitchen_setting",
+      "type": "dropdown",
+      "label": "Kitchen Setting",
+      "required": true,
+      "options": ["Traditional Indian Kitchen", "Modern Spice Rack", "Spice Market", "Cooking Preparation", "Storage Containers", "Rustic Display"]
+    },
+    {
+      "id": "culinary_context",
+      "type": "dropdown",
+      "label": "Culinary Context",
+      "required": true,
+      "options": ["Cooking Process", "Spice Collection", "Recipe Preparation", "Market Display", "Storage Organization", "Gift Packaging"]
+    },
+    {
+      "id": "presentation_mood",
+      "type": "dropdown",
+      "label": "Presentation Mood",
+      "required": true,
+      "options": ["Aromatic Appeal", "Traditional Authentic", "Modern Organized", "Rustic Natural", "Colorful Vibrant", "Premium Quality"]
+    },
+    {
+      "id": "spice_presentations",
+      "type": "checkbox_group",
+      "label": "Spice Presentations",
+      "required": false,
+      "options": ["Individual Spices", "Spice Collection", "Cooking Arrangement", "Storage Display", "Market Style", "Recipe Context"]
+    },
+    {
+      "id": "culinary_styling",
+      "type": "checkbox_group",
+      "label": "Culinary Styling",
+      "required": false,
+      "options": ["Traditional Utensils", "Wooden Spoons", "Clay Containers", "Brass Vessels", "Mortar Pestle", "Recipe Books"]
+    },
+    {
+      "id": "aromatic_story",
+      "type": "textarea",
+      "label": "Aromatic Story",
+      "required": false,
+      "placeholder": "Describe the aroma, culinary uses, or traditional significance of these spices..."
+    }
+  ]
+}

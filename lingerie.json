@@ -1,0 +1,58 @@
+{
+  "id": "lingerie",
+  "name": "Lingerie",
+  "description": "Women's intimate apparel and undergarments photography",
+  "icon": "Heart",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate elegant lingerie photography with tasteful sophistication and feminine confidence:",
+  "fields": [
+    {
+      "id": "lingerie_piece",
+      "type": "image_upload",
+      "label": "Lingerie Piece",
+      "required": true
+    },
+    {
+      "id": "lingerie_category",
+      "type": "dropdown",
+      "label": "Lingerie Category",
+      "required": true,
+      "options": ["Bra Set", "Bodysuit", "Camisole", "Slip Dress", "Robe/Kimono", "Sleep Set", "Other"]
+    },
+    {
+      "id": "intimate_setting",
+      "type": "dropdown",
+      "label": "Intimate Setting",
+      "required": true,
+      "options": ["Elegant Bedroom", "Luxury Boudoir", "Soft Studio", "Natural Light", "Minimalist Space", "Other"]
+    },
+    {
+      "id": "feminine_mood",
+      "type": "dropdown",
+      "label": "Feminine Mood",
+      "required": true,
+      "options": ["Elegant Sophistication", "Romantic Softness", "Confident Empowerment", "Luxurious Comfort", "Natural Beauty", "Other"]
+    },
+    {
+      "id": "tasteful_poses",
+      "type": "checkbox_group",
+      "label": "Tasteful Poses",
+      "required": false,
+      "options": ["Standing Elegant", "Sitting Graceful", "Lying Comfortable", "Mirror Reflection", "Silhouette Profile", "Natural Movement"]
+    },
+    {
+      "id": "intimate_styling",
+      "type": "checkbox_group",
+      "label": "Intimate Styling",
+      "required": false,
+      "options": ["Soft Lighting", "Silk Fabrics", "Delicate Jewelry", "Fresh Flowers", "Luxury Textures", "Minimal Makeup"]
+    },
+    {
+      "id": "feminine_confidence",
+      "type": "textarea",
+      "label": "Feminine Confidence",
+      "required": false,
+      "placeholder": "Describe the feminine empowerment, comfort, or elegant confidence this lingerie should convey..."
+    }
+  ]
+}

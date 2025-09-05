@@ -1,0 +1,58 @@
+{
+  "id": "activewear",
+  "name": "Activewear",
+  "description": "Women's athletic wear and fitness clothing",
+  "icon": "Dumbbell",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate dynamic activewear photography with fitness motivation and athletic performance appeal:",
+  "fields": [
+    {
+      "id": "activewear_piece",
+      "type": "image_upload",
+      "label": "Activewear Piece",
+      "required": true
+    },
+    {
+      "id": "workout_setting",
+      "type": "dropdown",
+      "label": "Workout Setting",
+      "required": true,
+      "options": ["Gym Environment", "Outdoor Running", "Yoga Studio", "Home Workout", "Beach Fitness", "Park Exercise", "Other"]
+    },
+    {
+      "id": "fitness_activity",
+      "type": "dropdown",
+      "label": "Fitness Activity",
+      "required": true,
+      "options": ["Yoga Practice", "Running/Cardio", "Weight Training", "Pilates", "Dance Fitness", "Outdoor Sports", "Other"]
+    },
+    {
+      "id": "athletic_mood",
+      "type": "dropdown",
+      "label": "Athletic Mood",
+      "required": true,
+      "options": ["Motivated Strong", "Zen Peaceful", "Energetic Dynamic", "Focused Determined", "Confident Powerful", "Other"]
+    },
+    {
+      "id": "fitness_poses",
+      "type": "checkbox_group",
+      "label": "Fitness Poses",
+      "required": false,
+      "options": ["Workout Action", "Stretching", "Running Motion", "Yoga Pose", "Strength Training", "Victory Celebration"]
+    },
+    {
+      "id": "athletic_styling",
+      "type": "checkbox_group",
+      "label": "Athletic Styling",
+      "required": false,
+      "options": ["Sports Bra", "Leggings", "Athletic Shoes", "Water Bottle", "Gym Towel", "Fitness Tracker"]
+    },
+    {
+      "id": "fitness_motivation",
+      "type": "textarea",
+      "label": "Fitness Motivation",
+      "required": false,
+      "placeholder": "Describe the fitness goals, athletic performance, or healthy lifestyle this activewear enables..."
+    }
+  ]
+}

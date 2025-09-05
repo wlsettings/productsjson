@@ -1,0 +1,64 @@
+{
+  "id": "tops",
+  "name": "Tops",
+  "description": "Women's casual and dressy tops for everyday fashion",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create versatile tops photography with everyday fashion appeal and styling flexibility:",
+  "fields": [
+    {
+      "id": "top_design",
+      "type": "image_upload",
+      "label": "Top Design",
+      "required": true
+    },
+    {
+      "id": "bottom_pairing",
+      "type": "image_upload",
+      "label": "Bottom Pairing",
+      "required": false
+    },
+    {
+      "id": "top_style",
+      "type": "dropdown",
+      "label": "Top Style",
+      "required": true,
+      "options": ["Basic Tee", "Tank Top", "Camisole", "Peplum Top", "Tunic Style", "Wrap Top", "Other"]
+    },
+    {
+      "id": "casual_setting",
+      "type": "dropdown",
+      "label": "Casual Setting",
+      "required": true,
+      "options": ["Everyday Casual", "Weekend Brunch", "Shopping Day", "Coffee Date", "Work Casual", "Vacation Relaxed", "Other"]
+    },
+    {
+      "id": "styling_approach",
+      "type": "dropdown",
+      "label": "Styling Approach",
+      "required": true,
+      "options": ["Effortless Casual", "Polished Neat", "Boho Relaxed", "Sporty Chic", "Minimalist Clean", "Trendy Fashion", "Other"]
+    },
+    {
+      "id": "casual_poses",
+      "type": "checkbox_group",
+      "label": "Casual Poses",
+      "required": false,
+      "options": ["Natural Standing", "Relaxed Sitting", "Walking Casual", "Laughing Candid", "Arms Crossed", "Hand on Hip"]
+    },
+    {
+      "id": "everyday_styling",
+      "type": "checkbox_group",
+      "label": "Everyday Styling",
+      "required": false,
+      "options": ["Denim Bottom", "Casual Sneakers", "Simple Jewelry", "Crossbody Bag", "Cardigan Layer", "Comfortable Flats"]
+    },
+    {
+      "id": "everyday_appeal",
+      "type": "textarea",
+      "label": "Everyday Appeal",
+      "required": false,
+      "placeholder": "Describe the comfort, versatility, or everyday style this top should represent..."
+    }
+  ]
+}

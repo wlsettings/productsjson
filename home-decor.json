@@ -1,0 +1,44 @@
+{
+  "id": "home-decor",
+  "name": "Home Decor",
+  "description": "Decorative items and home styling photography",
+  "icon": "Home",
+  "category": "Home & Living",
+  "baseInstructions": "Create beautiful home decor photography with stylish interior design:",
+  "fields": [
+    {
+      "id": "decor_item",
+      "type": "image_upload",
+      "label": "Decor Item",
+      "required": true
+    },
+    {
+      "id": "interior_style",
+      "type": "dropdown",
+      "label": "Interior Style",
+      "required": true,
+      "options": ["Modern Minimalist", "Rustic Farmhouse", "Bohemian Chic", "Industrial Loft", "Classic Traditional", "Scandinavian"]
+    },
+    {
+      "id": "room_context",
+      "type": "dropdown",
+      "label": "Room Context",
+      "required": true,
+      "options": ["Living Room", "Bedroom", "Kitchen", "Bathroom", "Entryway", "Home Office"]
+    },
+    {
+      "id": "styling_approaches",
+      "type": "checkbox_group",
+      "label": "Styling Approaches",
+      "required": false,
+      "options": ["Standalone Feature", "Grouped Arrangement", "Room Integration", "Seasonal Styling", "Color Coordination"]
+    },
+    {
+      "id": "atmosphere_notes",
+      "type": "textarea",
+      "label": "Atmosphere Notes",
+      "required": false,
+      "placeholder": "Describe the mood, lighting, and overall feeling you want to create..."
+    }
+  ]
+}

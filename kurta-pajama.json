@@ -1,0 +1,70 @@
+{
+  "id": "kurta-pajama",
+  "name": "Kurta Pajama",
+  "description": "Men's traditional kurta pajama and ethnic wear photography",
+  "icon": "Shirt",
+  "category": "Indian Traditional Wear",
+  "baseInstructions": "Create elegant men's kurta pajama photography with traditional Indian masculinity:",
+  "fields": [
+    {
+      "id": "kurta_design",
+      "type": "image_upload",
+      "label": "Kurta Design",
+      "required": true
+    },
+    {
+      "id": "pajama_bottom",
+      "type": "image_upload",
+      "label": "Pajama/Churidar",
+      "required": false
+    },
+    {
+      "id": "nehru_jacket",
+      "type": "image_upload",
+      "label": "Nehru Jacket/Waistcoat",
+      "required": false
+    },
+    {
+      "id": "kurta_style",
+      "type": "dropdown",
+      "label": "Kurta Style",
+      "required": true,
+      "options": ["Straight Cut", "A-Line", "Pathani Style", "Jodhpuri Style", "Angrakha Style", "Modern Fit"]
+    },
+    {
+      "id": "occasion_wear",
+      "type": "dropdown",
+      "label": "Occasion Wear",
+      "required": true,
+      "options": ["Wedding Function", "Festival Celebration", "Religious Ceremony", "Formal Event", "Casual Traditional", "Office Ethnic"]
+    },
+    {
+      "id": "traditional_setting",
+      "type": "dropdown",
+      "label": "Traditional Setting",
+      "required": true,
+      "options": ["Heritage Architecture", "Traditional Courtyard", "Temple Premises", "Royal Interior", "Garden Pavilion", "Modern Studio"]
+    },
+    {
+      "id": "masculine_poses",
+      "type": "checkbox_group",
+      "label": "Masculine Poses",
+      "required": false,
+      "options": ["Standing Confident", "Sitting Traditional", "Walking Dignified", "Hands Folded", "Leaning Casual", "Profile Portrait"]
+    },
+    {
+      "id": "styling_elements",
+      "type": "checkbox_group",
+      "label": "Styling Elements",
+      "required": false,
+      "options": ["Traditional Footwear", "Turban/Pagri", "Pocket Watch", "Brooch/Pin", "Stole/Shawl", "Beard Styling"]
+    },
+    {
+      "id": "traditional_appeal",
+      "type": "textarea",
+      "label": "Traditional Appeal",
+      "required": false,
+      "placeholder": "Describe the traditional masculinity, regional style, or cultural significance..."
+    }
+  ]
+}

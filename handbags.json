@@ -1,0 +1,44 @@
+{
+  "id": "handbags",
+  "name": "Handbags",
+  "description": "Professional handbag photography and lifestyle shots",
+  "icon": "ShoppingBag",
+  "category": "Fashion Accessories",
+  "baseInstructions": "Create professional handbag photography with elegant styling and commercial appeal:",
+  "fields": [
+    {
+      "id": "handbag_reference",
+      "type": "image_upload",
+      "label": "Handbag Reference",
+      "required": true
+    },
+    {
+      "id": "setting",
+      "type": "dropdown",
+      "label": "Setting",
+      "required": true,
+      "options": ["Studio Setup", "Lifestyle Scene", "Outdoor Setting", "Luxury Interior", "Minimalist Background"]
+    },
+    {
+      "id": "model_interaction",
+      "type": "dropdown",
+      "label": "Model Interaction",
+      "required": true,
+      "options": ["Product Only", "Model Carrying", "Model Holding", "Lifestyle Context"]
+    },
+    {
+      "id": "photography_styles",
+      "type": "checkbox_group",
+      "label": "Photography Styles",
+      "required": false,
+      "options": ["Product Shot", "Lifestyle Photo", "Detail Close-up", "Multiple Angles", "Fashion Editorial"]
+    },
+    {
+      "id": "additional_details",
+      "type": "textarea",
+      "label": "Additional Details",
+      "required": false,
+      "placeholder": "Specify materials, textures, styling preferences..."
+    }
+  ]
+}

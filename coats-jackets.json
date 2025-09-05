@@ -1,0 +1,64 @@
+{
+  "id": "coats-jackets",
+  "name": "Coats & Jackets",
+  "description": "Women's outerwear for style and weather protection",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create stylish outerwear photography with seasonal fashion appeal and layering sophistication:",
+  "fields": [
+    {
+      "id": "outerwear_piece",
+      "type": "image_upload",
+      "label": "Coat/Jacket",
+      "required": true
+    },
+    {
+      "id": "layering_outfit",
+      "type": "image_upload",
+      "label": "Layering Outfit",
+      "required": false
+    },
+    {
+      "id": "outerwear_style",
+      "type": "dropdown",
+      "label": "Outerwear Style",
+      "required": true,
+      "options": ["Trench Coat", "Denim Jacket", "Leather Jacket", "Wool Coat", "Bomber Jacket", "Cardigan Coat", "Other"]
+    },
+    {
+      "id": "seasonal_setting",
+      "type": "dropdown",
+      "label": "Seasonal Setting",
+      "required": true,
+      "options": ["Autumn Street", "Winter City", "Spring Garden", "Rainy Day", "Evening Out", "Travel Journey", "Other"]
+    },
+    {
+      "id": "layering_mood",
+      "type": "dropdown",
+      "label": "Layering Mood",
+      "required": true,
+      "options": ["Cozy Comfort", "Chic Sophistication", "Edgy Cool", "Classic Elegance", "Casual Warmth", "Other"]
+    },
+    {
+      "id": "outerwear_poses",
+      "type": "checkbox_group",
+      "label": "Outerwear Poses",
+      "required": false,
+      "options": ["Walking Confident", "Standing Wrapped", "Sitting Cozy", "Wind Flowing", "Hands in Pockets", "Collar Adjustment"]
+    },
+    {
+      "id": "seasonal_styling",
+      "type": "checkbox_group",
+      "label": "Seasonal Styling",
+      "required": false,
+      "options": ["Scarf Accent", "Boots Pairing", "Gloves", "Beanie/Hat", "Layered Jewelry", "Warm Accessories"]
+    },
+    {
+      "id": "seasonal_story",
+      "type": "textarea",
+      "label": "Seasonal Story",
+      "required": false,
+      "placeholder": "Describe the seasonal comfort, style protection, or weather-ready confidence this outerwear provides..."
+    }
+  ]
+}

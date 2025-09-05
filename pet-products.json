@@ -1,0 +1,44 @@
+{
+  "id": "pet-products",
+  "name": "Pet Products",
+  "description": "Pet accessories and animal care product photography",
+  "icon": "Heart",
+  "category": "Pets & Animals",
+  "baseInstructions": "Generate heartwarming pet product photography with animal care focus:",
+  "fields": [
+    {
+      "id": "pet_product",
+      "type": "image_upload",
+      "label": "Pet Product",
+      "required": true
+    },
+    {
+      "id": "pet_environment",
+      "type": "dropdown",
+      "label": "Pet Environment",
+      "required": true,
+      "options": ["Home Interior", "Outdoor Park", "Pet Store", "Veterinary Clinic", "Cozy Pet Space"]
+    },
+    {
+      "id": "animal_interaction",
+      "type": "dropdown",
+      "label": "Animal Interaction",
+      "required": true,
+      "options": ["Product Only", "With Pet", "Owner & Pet", "Multiple Pets", "Care Scene"]
+    },
+    {
+      "id": "lifestyle_contexts",
+      "type": "checkbox_group",
+      "label": "Lifestyle Contexts",
+      "required": false,
+      "options": ["Daily Care", "Playtime", "Training Session", "Comfort & Rest", "Health & Wellness"]
+    },
+    {
+      "id": "pet_care_story",
+      "type": "textarea",
+      "label": "Pet Care Story",
+      "required": false,
+      "placeholder": "Describe the pet care benefits or emotional connection you want to showcase..."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "footwear",
+  "name": "Footwear",
+  "description": "Shoes and footwear product photography",
+  "icon": "Footprints",
+  "category": "Fashion & Apparel",
+  "baseInstructions": "Generate professional footwear photography with style and comfort appeal:",
+  "fields": [
+    {
+      "id": "shoe_reference",
+      "type": "image_upload",
+      "label": "Footwear Reference",
+      "required": true
+    },
+    {
+      "id": "footwear_environment",
+      "type": "dropdown",
+      "label": "Environment",
+      "required": true,
+      "options": ["Studio Display", "Street Style", "Athletic Setting", "Formal Occasion", "Casual Lifestyle"]
+    },
+    {
+      "id": "wearing_context",
+      "type": "dropdown",
+      "label": "Wearing Context",
+      "required": true,
+      "options": ["Product Display", "On Model", "Action Shot", "Lifestyle Scene", "Multiple Pairs"]
+    },
+    {
+      "id": "photography_angles",
+      "type": "checkbox_group",
+      "label": "Photography Angles",
+      "required": false,
+      "options": ["Side Profile", "Front View", "Detail Close-up", "Sole View", "Wearing Action"]
+    },
+    {
+      "id": "comfort_story",
+      "type": "textarea",
+      "label": "Comfort Story",
+      "required": false,
+      "placeholder": "Describe the comfort, style, or occasion these shoes are perfect for..."
+    }
+  ]
+}

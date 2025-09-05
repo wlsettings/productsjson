@@ -1,0 +1,44 @@
+{
+  "id": "skincare",
+  "name": "Skincare Products",
+  "description": "Clean and fresh skincare product photography",
+  "icon": "Droplets",
+  "category": "Beauty & Cosmetics",
+  "baseInstructions": "Generate clean, fresh skincare product photography with health and wellness appeal:",
+  "fields": [
+    {
+      "id": "skincare_product",
+      "type": "image_upload",
+      "label": "Skincare Product",
+      "required": true
+    },
+    {
+      "id": "environment",
+      "type": "dropdown",
+      "label": "Environment",
+      "required": true,
+      "options": ["Spa Setting", "Natural Elements", "Clean Studio", "Bathroom Scene", "Outdoor Fresh"]
+    },
+    {
+      "id": "presentation_mood",
+      "type": "dropdown",
+      "label": "Presentation Mood",
+      "required": true,
+      "options": ["Fresh & Clean", "Luxury Spa", "Natural Organic", "Clinical Professional", "Wellness Lifestyle"]
+    },
+    {
+      "id": "composition_options",
+      "type": "checkbox_group",
+      "label": "Composition Options",
+      "required": false,
+      "options": ["Product Focus", "With Natural Elements", "Lifestyle Context", "Multiple Products", "Application Scene"]
+    },
+    {
+      "id": "wellness_message",
+      "type": "textarea",
+      "label": "Wellness Message",
+      "required": false,
+      "placeholder": "Describe the health benefits or wellness story you want to convey..."
+    }
+  ]
+}

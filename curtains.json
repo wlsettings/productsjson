@@ -1,0 +1,65 @@
+{
+  "id": "curtains",
+  "name": "Curtains",
+  "description": "Window treatments and curtain photography for home decor",
+  "icon": "Home",
+  "category": "Home Textiles",
+  "baseInstructions": "Generate elegant curtain and window treatment photography with home decor appeal:",
+  "fields": [
+    {
+      "id": "curtain_fabric",
+      "type": "image_upload",
+      "label": "Curtain Fabric/Design",
+      "required": true
+    },
+    {
+      "id": "curtain_style",
+      "type": "dropdown",
+      "label": "Curtain Style",
+      "required": true,
+      "options": ["Panel Curtains", "Sheer Curtains", "Blackout Curtains", "Valance Style", "Cafe Curtains", "Layered Curtains"]
+    },
+    {
+      "id": "room_setting",
+      "type": "dropdown",
+      "label": "Room Setting",
+      "required": true,
+      "options": ["Living Room", "Bedroom", "Dining Room", "Home Office", "Children's Room", "Kitchen Window"]
+    },
+    {
+      "id": "interior_style",
+      "type": "dropdown",
+      "label": "Interior Style",
+      "required": true,
+      "options": ["Modern Contemporary", "Traditional Indian", "Minimalist", "Bohemian", "Classic Elegant", "Rustic Charm"]
+    },
+    {
+      "id": "lighting_mood",
+      "type": "dropdown",
+      "label": "Lighting Mood",
+      "required": true,
+      "options": ["Natural Daylight", "Golden Hour", "Soft Evening", "Bright Morning", "Cozy Ambient"]
+    },
+    {
+      "id": "curtain_presentations",
+      "type": "checkbox_group",
+      "label": "Curtain Presentations",
+      "required": false,
+      "options": ["Fully Drawn", "Partially Open", "Flowing in Breeze", "Tied Back", "Layered Look", "Close-up Texture"]
+    },
+    {
+      "id": "room_styling",
+      "type": "checkbox_group",
+      "label": "Room Styling",
+      "required": false,
+      "options": ["Furniture Context", "Window View", "Room Decor", "Plant Styling", "Lighting Fixtures", "Color Coordination"]
+    },
+    {
+      "id": "home_vision",
+      "type": "textarea",
+      "label": "Home Vision",
+      "required": false,
+      "placeholder": "Describe the home atmosphere, privacy needs, or decorative vision these curtains create..."
+    }
+  ]
+}

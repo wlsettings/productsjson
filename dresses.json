@@ -1,0 +1,58 @@
+{
+  "id": "dresses",
+  "name": "Dresses",
+  "description": "Women's dresses for all occasions and styles",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate elegant dress photography with feminine appeal and occasion-appropriate styling:",
+  "fields": [
+    {
+      "id": "dress_design",
+      "type": "image_upload",
+      "label": "Dress Design",
+      "required": true
+    },
+    {
+      "id": "dress_length",
+      "type": "dropdown",
+      "label": "Dress Length",
+      "required": true,
+      "options": ["Mini Dress", "Knee Length", "Midi Dress", "Maxi Dress", "Asymmetrical", "Other"]
+    },
+    {
+      "id": "occasion_type",
+      "type": "dropdown",
+      "label": "Occasion Type",
+      "required": true,
+      "options": ["Casual Day", "Office Formal", "Date Night", "Party Event", "Wedding Guest", "Beach Vacation", "Other"]
+    },
+    {
+      "id": "fashion_environment",
+      "type": "dropdown",
+      "label": "Fashion Environment",
+      "required": true,
+      "options": ["Urban Street", "Garden Party", "Rooftop Terrace", "Beach Setting", "Elegant Interior", "Studio Clean", "Other"]
+    },
+    {
+      "id": "dress_poses",
+      "type": "checkbox_group",
+      "label": "Dress Poses",
+      "required": false,
+      "options": ["Standing Elegant", "Walking Graceful", "Sitting Pretty", "Twirling Motion", "Leaning Casual", "Dancing Free"]
+    },
+    {
+      "id": "styling_accessories",
+      "type": "checkbox_group",
+      "label": "Styling Accessories",
+      "required": false,
+      "options": ["Statement Jewelry", "Heels", "Clutch Bag", "Cardigan Layer", "Belt Accent", "Scarf Detail"]
+    },
+    {
+      "id": "feminine_appeal",
+      "type": "textarea",
+      "label": "Feminine Appeal",
+      "required": false,
+      "placeholder": "Describe the feminine style, elegance, or confidence this dress should convey..."
+    }
+  ]
+}

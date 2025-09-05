@@ -1,0 +1,64 @@
+{
+  "id": "jeans",
+  "name": "Jeans",
+  "description": "Women's denim jeans in various cuts and styles",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create stylish women's jeans photography with denim fashion appeal and versatile styling:",
+  "fields": [
+    {
+      "id": "jeans_design",
+      "type": "image_upload",
+      "label": "Jeans Design",
+      "required": true
+    },
+    {
+      "id": "top_styling",
+      "type": "image_upload",
+      "label": "Top Styling",
+      "required": false
+    },
+    {
+      "id": "jeans_fit",
+      "type": "dropdown",
+      "label": "Jeans Fit",
+      "required": true,
+      "options": ["Skinny Fit", "Straight Leg", "Bootcut", "Wide Leg", "Mom Jeans", "Boyfriend Style", "Other"]
+    },
+    {
+      "id": "denim_occasion",
+      "type": "dropdown",
+      "label": "Denim Occasion",
+      "required": true,
+      "options": ["Casual Daily", "Weekend Outing", "Date Look", "Work Casual", "Party Ready", "Travel Comfort", "Other"]
+    },
+    {
+      "id": "styling_environment",
+      "type": "dropdown",
+      "label": "Styling Environment",
+      "required": true,
+      "options": ["Urban Street", "Coffee Shop", "Campus Life", "Shopping Mall", "Park Casual", "Home Relaxed", "Other"]
+    },
+    {
+      "id": "denim_poses",
+      "type": "checkbox_group",
+      "label": "Denim Poses",
+      "required": false,
+      "options": ["Standing Confident", "Walking Stride", "Sitting Relaxed", "Leaning Cool", "Hands in Pockets", "Casual Stance"]
+    },
+    {
+      "id": "denim_styling",
+      "type": "checkbox_group",
+      "label": "Denim Styling",
+      "required": false,
+      "options": ["Sneakers Casual", "Heels Dressy", "Boots Edgy", "Blazer Smart", "Crop Top Trendy", "Oversized Shirt"]
+    },
+    {
+      "id": "denim_story",
+      "type": "textarea",
+      "label": "Denim Story",
+      "required": false,
+      "placeholder": "Describe the denim lifestyle, comfort, or fashion statement you want to showcase..."
+    }
+  ]
+}

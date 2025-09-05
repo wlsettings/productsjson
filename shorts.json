@@ -1,0 +1,64 @@
+{
+  "id": "shorts",
+  "name": "Shorts",
+  "description": "Women's shorts for casual and summer fashion",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate casual shorts photography with summer vibes and relaxed fashion appeal:",
+  "fields": [
+    {
+      "id": "shorts_design",
+      "type": "image_upload",
+      "label": "Shorts Design",
+      "required": true
+    },
+    {
+      "id": "top_pairing",
+      "type": "image_upload",
+      "label": "Top Pairing",
+      "required": false
+    },
+    {
+      "id": "shorts_length",
+      "type": "dropdown",
+      "label": "Shorts Length",
+      "required": true,
+      "options": ["High Waisted", "Mid Rise", "Low Rise", "Bermuda Length", "Hot Pants", "Cycling Shorts", "Other"]
+    },
+    {
+      "id": "summer_setting",
+      "type": "dropdown",
+      "label": "Summer Setting",
+      "required": true,
+      "options": ["Beach Day", "Pool Party", "Summer Festival", "Casual Outing", "Vacation Mode", "Outdoor Activity", "Other"]
+    },
+    {
+      "id": "casual_mood",
+      "type": "dropdown",
+      "label": "Casual Mood",
+      "required": true,
+      "options": ["Relaxed Comfort", "Sporty Active", "Boho Casual", "Chic Summer", "Playful Fun", "Effortless Cool", "Other"]
+    },
+    {
+      "id": "summer_poses",
+      "type": "checkbox_group",
+      "label": "Summer Poses",
+      "required": false,
+      "options": ["Beach Walking", "Sitting Relaxed", "Jumping Joy", "Stretching Active", "Laughing Candid", "Sun Enjoying"]
+    },
+    {
+      "id": "summer_styling",
+      "type": "checkbox_group",
+      "label": "Summer Styling",
+      "required": false,
+      "options": ["Sandals Casual", "Sneakers Active", "Sun Hat", "Beach Bag", "Sunglasses", "Layered Bracelets"]
+    },
+    {
+      "id": "summer_story",
+      "type": "textarea",
+      "label": "Summer Story",
+      "required": false,
+      "placeholder": "Describe the summer lifestyle, comfort, or carefree spirit these shorts represent..."
+    }
+  ]
+}

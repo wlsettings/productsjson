@@ -1,0 +1,64 @@
+{
+  "id": "swimwear",
+  "name": "Swimwear",
+  "description": "Women's swimsuits and beachwear for vacation and leisure",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create stunning swimwear photography with beach vacation appeal and summer confidence:",
+  "fields": [
+    {
+      "id": "swimwear_design",
+      "type": "image_upload",
+      "label": "Swimwear Design",
+      "required": true
+    },
+    {
+      "id": "beach_coverup",
+      "type": "image_upload",
+      "label": "Beach Cover-up",
+      "required": false
+    },
+    {
+      "id": "swimsuit_style",
+      "type": "dropdown",
+      "label": "Swimsuit Style",
+      "required": true,
+      "options": ["One Piece", "Bikini Set", "High Waisted", "Bandeau", "Halter Style", "Cut-out Design", "Other"]
+    },
+    {
+      "id": "beach_setting",
+      "type": "dropdown",
+      "label": "Beach Setting",
+      "required": true,
+      "options": ["Tropical Beach", "Pool Resort", "Ocean Waves", "Beach Club", "Yacht Deck", "Infinity Pool", "Other"]
+    },
+    {
+      "id": "vacation_mood",
+      "type": "dropdown",
+      "label": "Vacation Mood",
+      "required": true,
+      "options": ["Tropical Paradise", "Luxury Resort", "Beach Adventure", "Relaxed Vacation", "Summer Confidence", "Other"]
+    },
+    {
+      "id": "beach_poses",
+      "type": "checkbox_group",
+      "label": "Beach Poses",
+      "required": false,
+      "options": ["Beach Walking", "Pool Lounging", "Ocean Splash", "Sunbathing", "Beach Volleyball", "Sunset Silhouette"]
+    },
+    {
+      "id": "beach_styling",
+      "type": "checkbox_group",
+      "label": "Beach Styling",
+      "required": false,
+      "options": ["Sun Hat", "Beach Bag", "Flip Flops", "Sunglasses", "Beach Towel", "Tropical Drink"]
+    },
+    {
+      "id": "vacation_vision",
+      "type": "textarea",
+      "label": "Vacation Vision",
+      "required": false,
+      "placeholder": "Describe the vacation dreams, beach confidence, or summer escape this swimwear represents..."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "beverages",
+  "name": "Beverages",
+  "description": "Drink products and beverage photography",
+  "icon": "Coffee",
+  "category": "Food & Beverage",
+  "baseInstructions": "Create refreshing beverage photography with thirst-quenching appeal:",
+  "fields": [
+    {
+      "id": "beverage_product",
+      "type": "image_upload",
+      "label": "Beverage Product",
+      "required": true
+    },
+    {
+      "id": "drink_setting",
+      "type": "dropdown",
+      "label": "Drink Setting",
+      "required": true,
+      "options": ["Cafe Atmosphere", "Home Kitchen", "Outdoor Refreshment", "Bar Setting", "Health & Wellness"]
+    },
+    {
+      "id": "serving_style",
+      "type": "dropdown",
+      "label": "Serving Style",
+      "required": true,
+      "options": ["Bottle/Can Focus", "Poured in Glass", "With Ice & Garnish", "Multiple Servings", "Lifestyle Context"]
+    },
+    {
+      "id": "beverage_presentations",
+      "type": "checkbox_group",
+      "label": "Beverage Presentations",
+      "required": false,
+      "options": ["Product Packaging", "Served Drink", "Pouring Action", "With Food Pairing", "Social Setting"]
+    },
+    {
+      "id": "refreshment_story",
+      "type": "textarea",
+      "label": "Refreshment Story",
+      "required": false,
+      "placeholder": "Describe the taste, occasion, or lifestyle moment you want to capture..."
+    }
+  ]
+}

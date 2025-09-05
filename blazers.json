@@ -1,0 +1,70 @@
+{
+  "id": "blazers",
+  "name": "Blazers",
+  "description": "Women's blazers for professional and smart casual wear",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate powerful blazer photography with professional confidence and sophisticated styling:",
+  "fields": [
+    {
+      "id": "blazer_design",
+      "type": "image_upload",
+      "label": "Blazer Design",
+      "required": true
+    },
+    {
+      "id": "inner_wear",
+      "type": "image_upload",
+      "label": "Inner Wear (Shirt/Top)",
+      "required": false
+    },
+    {
+      "id": "bottom_wear",
+      "type": "image_upload",
+      "label": "Bottom Wear (Pants/Skirt)",
+      "required": false
+    },
+    {
+      "id": "blazer_fit",
+      "type": "dropdown",
+      "label": "Blazer Fit",
+      "required": true,
+      "options": ["Tailored Fit", "Oversized", "Cropped Length", "Long Line", "Double Breasted", "Single Button", "Other"]
+    },
+    {
+      "id": "professional_context",
+      "type": "dropdown",
+      "label": "Professional Context",
+      "required": true,
+      "options": ["Corporate Meeting", "Business Presentation", "Office Daily", "Networking Event", "Smart Casual", "Power Dressing", "Other"]
+    },
+    {
+      "id": "confidence_mood",
+      "type": "dropdown",
+      "label": "Confidence Mood",
+      "required": true,
+      "options": ["Executive Power", "Professional Grace", "Modern Authority", "Approachable Leader", "Confident Professional", "Other"]
+    },
+    {
+      "id": "power_poses",
+      "type": "checkbox_group",
+      "label": "Power Poses",
+      "required": false,
+      "options": ["Standing Authoritative", "Walking Determined", "Sitting Executive", "Presenting Confident", "Handshake Ready", "Leadership Stance"]
+    },
+    {
+      "id": "professional_styling",
+      "type": "checkbox_group",
+      "label": "Professional Styling",
+      "required": false,
+      "options": ["Statement Watch", "Professional Heels", "Structured Bag", "Minimal Jewelry", "Silk Scarf", "Classic Pumps"]
+    },
+    {
+      "id": "power_vision",
+      "type": "textarea",
+      "label": "Power Vision",
+      "required": false,
+      "placeholder": "Describe the professional authority, confidence, or leadership this blazer should represent..."
+    }
+  ]
+}

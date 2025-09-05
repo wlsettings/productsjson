@@ -1,0 +1,64 @@
+{
+  "id": "bell-bottoms",
+  "name": "Bell Bottoms",
+  "description": "Retro bell bottom pants and flared jeans photography",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create retro-inspired bell bottom photography with vintage fashion appeal and groovy styling:",
+  "fields": [
+    {
+      "id": "bell_bottom_design",
+      "type": "image_upload",
+      "label": "Bell Bottom Design",
+      "required": true
+    },
+    {
+      "id": "top_pairing",
+      "type": "image_upload",
+      "label": "Top Pairing",
+      "required": false
+    },
+    {
+      "id": "flare_style",
+      "type": "dropdown",
+      "label": "Flare Style",
+      "required": true,
+      "options": ["Wide Leg", "Extreme Flare", "Subtle Bell", "Bootcut Flare", "Palazzo Style", "Other"]
+    },
+    {
+      "id": "retro_setting",
+      "type": "dropdown",
+      "label": "Retro Setting",
+      "required": true,
+      "options": ["70s Disco", "Vintage Studio", "Retro Cafe", "Music Festival", "Street Fashion", "Boho Market", "Other"]
+    },
+    {
+      "id": "vintage_mood",
+      "type": "dropdown",
+      "label": "Vintage Mood",
+      "required": true,
+      "options": ["Groovy 70s", "Hippie Chic", "Disco Glam", "Boho Free", "Rock Vintage", "Modern Retro", "Other"]
+    },
+    {
+      "id": "retro_poses",
+      "type": "checkbox_group",
+      "label": "Retro Poses",
+      "required": false,
+      "options": ["Dancing Motion", "Walking Confident", "Sitting Cross-legged", "Leaning Cool", "Hands on Hips", "Twirling Flare"]
+    },
+    {
+      "id": "vintage_styling",
+      "type": "checkbox_group",
+      "label": "Vintage Styling",
+      "required": false,
+      "options": ["Platform Shoes", "Vintage Accessories", "Retro Sunglasses", "Headband", "Long Necklaces", "Fringe Bag"]
+    },
+    {
+      "id": "retro_vision",
+      "type": "textarea",
+      "label": "Retro Vision",
+      "required": false,
+      "placeholder": "Describe the vintage era, music influence, or retro style you want to capture..."
+    }
+  ]
+}

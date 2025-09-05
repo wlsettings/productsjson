@@ -1,0 +1,64 @@
+{
+  "id": "skirts",
+  "name": "Skirts",
+  "description": "Women's skirts in various lengths and styles",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Generate feminine skirt photography with graceful styling and versatile fashion appeal:",
+  "fields": [
+    {
+      "id": "skirt_design",
+      "type": "image_upload",
+      "label": "Skirt Design",
+      "required": true
+    },
+    {
+      "id": "top_combination",
+      "type": "image_upload",
+      "label": "Top Combination",
+      "required": false
+    },
+    {
+      "id": "skirt_length",
+      "type": "dropdown",
+      "label": "Skirt Length",
+      "required": true,
+      "options": ["Mini Skirt", "Above Knee", "Knee Length", "Midi Skirt", "Maxi Skirt", "Asymmetrical", "Other"]
+    },
+    {
+      "id": "skirt_silhouette",
+      "type": "dropdown",
+      "label": "Skirt Silhouette",
+      "required": true,
+      "options": ["A-Line", "Pencil Skirt", "Pleated", "Circle Skirt", "Wrap Style", "Tiered", "Other"]
+    },
+    {
+      "id": "wearing_occasion",
+      "type": "dropdown",
+      "label": "Wearing Occasion",
+      "required": true,
+      "options": ["Office Professional", "Casual Weekend", "Date Night", "Brunch Outing", "Party Event", "Vacation Style", "Other"]
+    },
+    {
+      "id": "feminine_poses",
+      "type": "checkbox_group",
+      "label": "Feminine Poses",
+      "required": false,
+      "options": ["Standing Graceful", "Walking Elegant", "Sitting Ladylike", "Twirling Skirt", "Wind Flowing", "Confident Stride"]
+    },
+    {
+      "id": "skirt_styling",
+      "type": "checkbox_group",
+      "label": "Skirt Styling",
+      "required": false,
+      "options": ["Tucked Blouse", "Crop Top Pair", "Blazer Professional", "Cardigan Cozy", "Statement Belt", "Ankle Boots"]
+    },
+    {
+      "id": "feminine_vision",
+      "type": "textarea",
+      "label": "Feminine Vision",
+      "required": false,
+      "placeholder": "Describe the feminine style, elegance, or confidence this skirt should represent..."
+    }
+  ]
+}

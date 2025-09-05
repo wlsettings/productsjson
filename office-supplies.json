@@ -1,0 +1,44 @@
+{
+  "id": "office-supplies",
+  "name": "Office Supplies",
+  "description": "Business and office product photography",
+  "icon": "Briefcase",
+  "category": "Business & Office",
+  "baseInstructions": "Generate professional office supplies photography with business and productivity appeal:",
+  "fields": [
+    {
+      "id": "office_product",
+      "type": "image_upload",
+      "label": "Office Product",
+      "required": true
+    },
+    {
+      "id": "workspace_setting",
+      "type": "dropdown",
+      "label": "Workspace Setting",
+      "required": true,
+      "options": ["Modern Office", "Home Office", "Executive Suite", "Creative Studio", "Meeting Room"]
+    },
+    {
+      "id": "business_context",
+      "type": "dropdown",
+      "label": "Business Context",
+      "required": true,
+      "options": ["Product Display", "In Professional Use", "Organized Workspace", "Business Meeting", "Productivity Scene"]
+    },
+    {
+      "id": "professional_presentations",
+      "type": "checkbox_group",
+      "label": "Professional Presentations",
+      "required": false,
+      "options": ["Product Focus", "Workspace Integration", "Business Use", "Organization System", "Professional Setup"]
+    },
+    {
+      "id": "productivity_vision",
+      "type": "textarea",
+      "label": "Productivity Vision",
+      "required": false,
+      "placeholder": "Describe the professional benefits or workplace efficiency this product enables..."
+    }
+  ]
+}

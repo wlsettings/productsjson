@@ -1,0 +1,44 @@
+{
+  "id": "travel-gear",
+  "name": "Travel Gear",
+  "description": "Travel accessories and luggage photography",
+  "icon": "Luggage",
+  "category": "Travel & Lifestyle",
+  "baseInstructions": "Generate adventurous travel gear photography with exploration appeal:",
+  "fields": [
+    {
+      "id": "travel_item",
+      "type": "image_upload",
+      "label": "Travel Item",
+      "required": true
+    },
+    {
+      "id": "travel_destination",
+      "type": "dropdown",
+      "label": "Travel Destination",
+      "required": true,
+      "options": ["Airport Terminal", "Hotel Room", "Outdoor Adventure", "City Exploration", "Beach Vacation"]
+    },
+    {
+      "id": "journey_context",
+      "type": "dropdown",
+      "label": "Journey Context",
+      "required": true,
+      "options": ["Product Display", "Packing Scene", "Travel Use", "Adventure Ready", "Destination Arrival"]
+    },
+    {
+      "id": "travel_presentations",
+      "type": "checkbox_group",
+      "label": "Travel Presentations",
+      "required": false,
+      "options": ["Product Focus", "Packing Process", "Travel Action", "Destination Context", "Adventure Scene"]
+    },
+    {
+      "id": "adventure_story",
+      "type": "textarea",
+      "label": "Adventure Story",
+      "required": false,
+      "placeholder": "Describe the travel experience or adventure this gear enables..."
+    }
+  ]
+}

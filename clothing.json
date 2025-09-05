@@ -1,0 +1,44 @@
+{
+  "id": "clothing",
+  "name": "Clothing",
+  "description": "Fashion apparel and clothing photography",
+  "icon": "Shirt",
+  "category": "Fashion & Apparel",
+  "baseInstructions": "Generate stylish clothing photography with fashion appeal:",
+  "fields": [
+    {
+      "id": "clothing_item",
+      "type": "image_upload",
+      "label": "Clothing Item",
+      "required": true
+    },
+    {
+      "id": "fashion_setting",
+      "type": "dropdown",
+      "label": "Fashion Setting",
+      "required": true,
+      "options": ["Studio Photography", "Street Style", "Lifestyle Scene", "Fashion Editorial", "Casual Environment"]
+    },
+    {
+      "id": "model_presentation",
+      "type": "dropdown",
+      "label": "Model Presentation",
+      "required": true,
+      "options": ["Professional Model", "Lifestyle Model", "Product Only", "Flat Lay", "Mannequin Display"]
+    },
+    {
+      "id": "style_approaches",
+      "type": "checkbox_group",
+      "label": "Style Approaches",
+      "required": false,
+      "options": ["Fashion Portrait", "Full Outfit", "Detail Close-up", "Multiple Angles", "Styling Context"]
+    },
+    {
+      "id": "fashion_vision",
+      "type": "textarea",
+      "label": "Fashion Vision",
+      "required": false,
+      "placeholder": "Describe the style, occasion, or fashion statement you want to create..."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "indian-footwear",
+  "name": "Indian Footwear",
+  "description": "Traditional Indian shoes, sandals, and ethnic footwear photography",
+  "icon": "Footprints",
+  "category": "Indian Traditional Accessories",
+  "baseInstructions": "Generate elegant Indian footwear photography with traditional craftsmanship and cultural appeal:",
+  "fields": [
+    {
+      "id": "footwear_design",
+      "type": "image_upload",
+      "label": "Footwear Design",
+      "required": true
+    },
+    {
+      "id": "footwear_type",
+      "type": "dropdown",
+      "label": "Footwear Type",
+      "required": true,
+      "options": ["Juttis/Mojaris", "Kolhapuris", "Paduka Sandals", "Ethnic Heels", "Traditional Flats", "Embroidered Shoes"]
+    },
+    {
+      "id": "craft_style",
+      "type": "dropdown",
+      "label": "Craft Style",
+      "required": true,
+      "options": ["Hand Embroidered", "Mirror Work", "Beadwork", "Leather Craft", "Fabric Art", "Metal Embellishments"]
+    },
+    {
+      "id": "cultural_context",
+      "type": "dropdown",
+      "label": "Cultural Context",
+      "required": true,
+      "options": ["Wedding Wear", "Festival Footwear", "Daily Traditional", "Dance Performance", "Religious Ceremony", "Ethnic Fashion"]
+    },
+    {
+      "id": "presentation_setting",
+      "type": "dropdown",
+      "label": "Presentation Setting",
+      "required": true,
+      "options": ["Traditional Display", "Model Wearing", "Craft Workshop", "Ethnic Store", "Cultural Event", "Modern Studio"]
+    },
+    {
+      "id": "footwear_presentations",
+      "type": "checkbox_group",
+      "label": "Footwear Presentations",
+      "required": false,
+      "options": ["Pair Display", "Single Shoe Focus", "Wearing Context", "Craft Detail", "Cultural Setting", "Comfort Demonstration"]
+    },
+    {
+      "id": "traditional_craftsmanship",
+      "type": "checkbox_group",
+      "label": "Traditional Craftsmanship",
+      "required": false,
+      "options": ["Embroidery Work", "Handmade Quality", "Regional Technique", "Artisan Skill", "Cultural Patterns", "Heritage Craft"]
+    },
+    {
+      "id": "cultural_significance",
+      "type": "textarea",
+      "label": "Cultural Significance",
+      "required": false,
+      "placeholder": "Describe the regional craft tradition, cultural importance, or traditional occasions for this footwear..."
+    }
+  ]
+}

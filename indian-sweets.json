@@ -1,0 +1,65 @@
+{
+  "id": "indian-sweets",
+  "name": "Indian Sweets",
+  "description": "Traditional Indian mithai and sweets photography",
+  "icon": "Coffee",
+  "category": "Indian Food & Sweets",
+  "baseInstructions": "Create appetizing traditional Indian sweets photography with cultural and festive appeal:",
+  "fields": [
+    {
+      "id": "sweet_variety",
+      "type": "image_upload",
+      "label": "Sweet Variety",
+      "required": true
+    },
+    {
+      "id": "sweet_category",
+      "type": "dropdown",
+      "label": "Sweet Category",
+      "required": true,
+      "options": ["Milk Based (Barfi/Kalakand)", "Syrup Based (Gulab Jamun/Jalebi)", "Dry Fruits (Kaju Katli)", "Regional Special", "Festival Special", "Modern Fusion"]
+    },
+    {
+      "id": "presentation_style",
+      "type": "dropdown",
+      "label": "Presentation Style",
+      "required": true,
+      "options": ["Traditional Thali", "Gift Box Packaging", "Festival Arrangement", "Sweet Shop Display", "Home Made Style", "Luxury Presentation"]
+    },
+    {
+      "id": "cultural_setting",
+      "type": "dropdown",
+      "label": "Cultural Setting",
+      "required": true,
+      "options": ["Festival Decoration", "Traditional Kitchen", "Sweet Shop", "Gift Presentation", "Puja Setup", "Celebration Table"]
+    },
+    {
+      "id": "occasion_context",
+      "type": "dropdown",
+      "label": "Occasion Context",
+      "required": true,
+      "options": ["Diwali Festival", "Wedding Celebration", "Religious Festival", "Birthday Special", "Gift Giving", "Daily Treat"]
+    },
+    {
+      "id": "sweet_presentations",
+      "type": "checkbox_group",
+      "label": "Sweet Presentations",
+      "required": false,
+      "options": ["Individual Pieces", "Assorted Variety", "Gift Box Layout", "Traditional Serving", "Close-up Texture", "Garnish Details"]
+    },
+    {
+      "id": "festive_elements",
+      "type": "checkbox_group",
+      "label": "Festive Elements",
+      "required": false,
+      "options": ["Diyas/Candles", "Flower Decoration", "Rangoli Patterns", "Traditional Utensils", "Gift Wrapping", "Religious Symbols"]
+    },
+    {
+      "id": "taste_tradition",
+      "type": "textarea",
+      "label": "Taste & Tradition",
+      "required": false,
+      "placeholder": "Describe the traditional recipe, regional significance, or festive importance of these sweets..."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "food-products",
+  "name": "Food Products",
+  "description": "Food packaging and culinary product photography",
+  "icon": "UtensilsCrossed",
+  "category": "Food & Beverage",
+  "baseInstructions": "Generate appetizing food product photography with culinary appeal:",
+  "fields": [
+    {
+      "id": "food_product",
+      "type": "image_upload",
+      "label": "Food Product",
+      "required": true
+    },
+    {
+      "id": "culinary_setting",
+      "type": "dropdown",
+      "label": "Culinary Setting",
+      "required": true,
+      "options": ["Kitchen Counter", "Dining Table", "Restaurant Style", "Outdoor Picnic", "Gourmet Display"]
+    },
+    {
+      "id": "presentation_style",
+      "type": "dropdown",
+      "label": "Presentation Style",
+      "required": true,
+      "options": ["Package Focus", "Prepared Dish", "Ingredient Showcase", "Cooking Process", "Serving Suggestion"]
+    },
+    {
+      "id": "food_photography_styles",
+      "type": "checkbox_group",
+      "label": "Food Photography Styles",
+      "required": false,
+      "options": ["Product Packaging", "Prepared Food", "Cooking Process", "Ingredient Display", "Lifestyle Dining"]
+    },
+    {
+      "id": "taste_appeal",
+      "type": "textarea",
+      "label": "Taste Appeal",
+      "required": false,
+      "placeholder": "Describe the flavors, quality, or culinary experience you want to convey..."
+    }
+  ]
+}

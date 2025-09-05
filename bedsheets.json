@@ -1,0 +1,64 @@
+{
+  "id": "bedsheets",
+  "name": "Bedsheets",
+  "description": "Home textile and bedding photography with comfort appeal",
+  "icon": "Home",
+  "category": "Home Textiles",
+  "baseInstructions": "Create inviting bedsheet and bedding photography with comfort and home appeal:",
+  "fields": [
+    {
+      "id": "bedsheet_design",
+      "type": "image_upload",
+      "label": "Bedsheet Design/Pattern",
+      "required": true
+    },
+    {
+      "id": "pillow_covers",
+      "type": "image_upload",
+      "label": "Pillow Covers",
+      "required": false
+    },
+    {
+      "id": "bed_size",
+      "type": "dropdown",
+      "label": "Bed Size",
+      "required": true,
+      "options": ["Single Bed", "Double Bed", "Queen Size", "King Size", "Super King"]
+    },
+    {
+      "id": "bedroom_style",
+      "type": "dropdown",
+      "label": "Bedroom Style",
+      "required": true,
+      "options": ["Modern Contemporary", "Traditional Indian", "Minimalist Clean", "Luxury Hotel", "Cozy Homely", "Bohemian Chic"]
+    },
+    {
+      "id": "room_lighting",
+      "type": "dropdown",
+      "label": "Room Lighting",
+      "required": true,
+      "options": ["Natural Daylight", "Warm Evening", "Soft Morning", "Cozy Night", "Bright Airy"]
+    },
+    {
+      "id": "bed_presentations",
+      "type": "checkbox_group",
+      "label": "Bed Presentations",
+      "required": false,
+      "options": ["Neatly Made Bed", "Slightly Unmade", "Flat Lay Display", "Corner Detail", "Full Room View", "Close-up Texture"]
+    },
+    {
+      "id": "styling_elements",
+      "type": "checkbox_group",
+      "label": "Styling Elements",
+      "required": false,
+      "options": ["Decorative Cushions", "Throw Blankets", "Bedside Decor", "Plants/Flowers", "Books/Magazine", "Morning Coffee"]
+    },
+    {
+      "id": "comfort_story",
+      "type": "textarea",
+      "label": "Comfort Story",
+      "required": false,
+      "placeholder": "Describe the comfort, quality, or home feeling these bedsheets should convey..."
+    }
+  ]
+}

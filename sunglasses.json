@@ -1,0 +1,44 @@
+{
+  "id": "sunglasses",
+  "name": "Sunglasses",
+  "description": "Stylish sunglasses photography and modeling",
+  "icon": "Sun",
+  "category": "Fashion Accessories",
+  "baseInstructions": "Create fashionable sunglasses photography with style and appeal:",
+  "fields": [
+    {
+      "id": "sunglasses_reference",
+      "type": "image_upload",
+      "label": "Sunglasses Reference",
+      "required": true
+    },
+    {
+      "id": "environment",
+      "type": "dropdown",
+      "label": "Environment",
+      "required": true,
+      "options": ["Beach Setting", "Urban Street", "Studio Setup", "Outdoor Cafe", "Luxury Interior"]
+    },
+    {
+      "id": "model_style",
+      "type": "dropdown",
+      "label": "Model Style",
+      "required": true,
+      "options": ["Fashion Model", "Casual Lifestyle", "Business Professional", "Sporty Active", "Product Only"]
+    },
+    {
+      "id": "shot_variations",
+      "type": "checkbox_group",
+      "label": "Shot Variations",
+      "required": false,
+      "options": ["Portrait Style", "Full Body", "Product Close-up", "Action Shot", "Lifestyle Context"]
+    },
+    {
+      "id": "creative_direction",
+      "type": "textarea",
+      "label": "Creative Direction",
+      "required": false,
+      "placeholder": "Describe the mood, lighting, or specific styling you want..."
+    }
+  ]
+}

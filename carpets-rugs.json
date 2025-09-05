@@ -1,0 +1,65 @@
+{
+  "id": "carpets-rugs",
+  "name": "Carpets & Rugs",
+  "description": "Floor coverings and carpet photography for interior design",
+  "icon": "Home",
+  "category": "Home Textiles",
+  "baseInstructions": "Create beautiful carpet and rug photography with interior design and comfort appeal:",
+  "fields": [
+    {
+      "id": "carpet_design",
+      "type": "image_upload",
+      "label": "Carpet/Rug Design",
+      "required": true
+    },
+    {
+      "id": "carpet_type",
+      "type": "dropdown",
+      "label": "Carpet Type",
+      "required": true,
+      "options": ["Persian Rug", "Modern Carpet", "Traditional Indian", "Geometric Pattern", "Vintage Style", "Contemporary Design"]
+    },
+    {
+      "id": "room_placement",
+      "type": "dropdown",
+      "label": "Room Placement",
+      "required": true,
+      "options": ["Living Room Center", "Bedroom Floor", "Dining Area", "Entryway", "Study Room", "Prayer Room"]
+    },
+    {
+      "id": "interior_theme",
+      "type": "dropdown",
+      "label": "Interior Theme",
+      "required": true,
+      "options": ["Traditional Indian", "Modern Minimalist", "Luxury Classic", "Bohemian Eclectic", "Contemporary Chic", "Rustic Traditional"]
+    },
+    {
+      "id": "furniture_context",
+      "type": "dropdown",
+      "label": "Furniture Context",
+      "required": true,
+      "options": ["With Sofa Set", "Dining Table Area", "Bed Placement", "Standalone Display", "Reading Corner", "Prayer Setup"]
+    },
+    {
+      "id": "carpet_presentations",
+      "type": "checkbox_group",
+      "label": "Carpet Presentations",
+      "required": false,
+      "options": ["Full Carpet View", "Corner Detail", "Texture Close-up", "Room Integration", "Pattern Focus", "Edge Finishing"]
+    },
+    {
+      "id": "room_styling",
+      "type": "checkbox_group",
+      "label": "Room Styling",
+      "required": false,
+      "options": ["Furniture Arrangement", "Lighting Setup", "Decorative Items", "Plant Styling", "Wall Art", "Color Harmony"]
+    },
+    {
+      "id": "comfort_appeal",
+      "type": "textarea",
+      "label": "Comfort Appeal",
+      "required": false,
+      "placeholder": "Describe the comfort, warmth, or cultural significance this carpet brings to the home..."
+    }
+  ]
+}

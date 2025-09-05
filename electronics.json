@@ -1,0 +1,44 @@
+{
+  "id": "electronics",
+  "name": "Electronics",
+  "description": "Tech product photography and device showcases",
+  "icon": "Smartphone",
+  "category": "Technology",
+  "baseInstructions": "Create sleek electronics photography with modern tech appeal:",
+  "fields": [
+    {
+      "id": "electronic_device",
+      "type": "image_upload",
+      "label": "Electronic Device",
+      "required": true
+    },
+    {
+      "id": "tech_environment",
+      "type": "dropdown",
+      "label": "Tech Environment",
+      "required": true,
+      "options": ["Clean Studio", "Modern Office", "Home Setup", "Outdoor Tech", "Futuristic Setting"]
+    },
+    {
+      "id": "presentation_focus",
+      "type": "dropdown",
+      "label": "Presentation Focus",
+      "required": true,
+      "options": ["Product Features", "Lifestyle Usage", "Technical Specs", "User Interaction", "Brand Showcase"]
+    },
+    {
+      "id": "photography_styles",
+      "type": "checkbox_group",
+      "label": "Photography Styles",
+      "required": false,
+      "options": ["Product Isolation", "In Use Context", "Feature Highlight", "Multiple Angles", "Lifestyle Integration"]
+    },
+    {
+      "id": "tech_story",
+      "type": "textarea",
+      "label": "Tech Story",
+      "required": false,
+      "placeholder": "Describe the technology benefits or user experience you want to highlight..."
+    }
+  ]
+}

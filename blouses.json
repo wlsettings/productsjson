@@ -1,0 +1,64 @@
+{
+  "id": "blouses",
+  "name": "Blouses",
+  "description": "Women's blouses and formal tops for professional and elegant wear",
+  "icon": "Shirt",
+  "category": "Western Female Fashion",
+  "baseInstructions": "Create sophisticated blouse photography with professional elegance and feminine appeal:",
+  "fields": [
+    {
+      "id": "blouse_design",
+      "type": "image_upload",
+      "label": "Blouse Design",
+      "required": true
+    },
+    {
+      "id": "bottom_styling",
+      "type": "image_upload",
+      "label": "Bottom Styling (Skirt/Pants)",
+      "required": false
+    },
+    {
+      "id": "blouse_neckline",
+      "type": "dropdown",
+      "label": "Blouse Neckline",
+      "required": true,
+      "options": ["Button-Down", "V-Neck", "Round Neck", "Bow Tie", "Wrap Front", "High Neck", "Other"]
+    },
+    {
+      "id": "professional_setting",
+      "type": "dropdown",
+      "label": "Professional Setting",
+      "required": true,
+      "options": ["Corporate Office", "Business Meeting", "Professional Event", "Work Casual", "Smart Casual", "Executive Style", "Other"]
+    },
+    {
+      "id": "elegance_mood",
+      "type": "dropdown",
+      "label": "Elegance Mood",
+      "required": true,
+      "options": ["Professional Power", "Feminine Grace", "Modern Sophistication", "Classic Elegance", "Contemporary Chic", "Other"]
+    },
+    {
+      "id": "professional_poses",
+      "type": "checkbox_group",
+      "label": "Professional Poses",
+      "required": false,
+      "options": ["Standing Confident", "Sitting Professional", "Walking Purposeful", "Presenting", "Thoughtful Pose", "Leadership Stance"]
+    },
+    {
+      "id": "business_styling",
+      "type": "checkbox_group",
+      "label": "Business Styling",
+      "required": false,
+      "options": ["Blazer Layer", "Statement Necklace", "Professional Heels", "Structured Bag", "Watch Accessory", "Minimal Jewelry"]
+    },
+    {
+      "id": "professional_vision",
+      "type": "textarea",
+      "label": "Professional Vision",
+      "required": false,
+      "placeholder": "Describe the professional confidence, elegance, or business appeal this blouse should convey..."
+    }
+  ]
+}
